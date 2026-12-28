@@ -1,0 +1,8015 @@
+{
+  "title": "《少名彦名命三十六法和薬伝秘書》轉錄（京都大学附属図書館 富士川文庫藏寫本） / Sukunahikonanomikoto sanjūroppō wayaku denhisho, a transcription of the Fujikawa Collection manuscript at Kyoto University Library",
+  "version": "0.2.0",
+  "publication_status": "candidate-unpublished",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "catalogue": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003651",
+    "manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003651/manifest.json",
+    "manifest_sha256": "3671caaf62107e640b4a4f393854bdad8b44bc3ad5f3bef0ef7b60ba1e0d1083",
+    "institution": "京都大学附属図書館 富士川文庫",
+    "catalogue_id": "RB00003651",
+    "title": "少名彦名命三十六法和薬伝秘書",
+    "shelfmark": "ス/26",
+    "registration": "185684",
+    "edition": "京都大学附属図書館 富士川文庫 ス/26，寫本一冊",
+    "source_record_doi": "10.82748/rb00003651"
+  },
+  "pages": [
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p1",
+      "label": "館方影像 1",
+      "image_sha256": "58c7e3f0093860dbb5fb50103fba2af541b946ff1ac130e4026c700c7a2799d6",
+      "state": "reviewed",
+      "note": "全幅只有一個閉合的書冊或帙的正面。表面是藍色布，左緣有兩組灰綠色繫帶結，右緣可見內側紙邊及書背。圖右側和下方有比例尺，最右邊有色卡，都屬拍攝工具，比例尺上的數字不錄。左上貼縱長白紙題簽一條（約 x648–822, y122–862），墨書大字一行，無細註、圈點或墨印。右下近右緣處貼館藏書標（約 x1338–1402, y955–1140），只露出左側窄邊：藍框內有「富」一字，左上角和左下角各有一個小圓形印記，「富」下方有細小墨痕，都辨認不出，其餘部分轉入右緣而看不到。右緣 x1378–1400, y115–800 有一條米色紙邊，上有斷續墨跡，應為內側題簽或書背文字的側面，本幅無法辨字。其餘布面確無文字，未見透墨或墨污。本面只錄到題簽一欄、書標一處及側緣墨跡一處，未讀位置只有以上兩處被遮擋或只見側面的區域，已分別列入 gaps。",
+      "columns": [
+        {
+          "id": "p001-c001",
+          "layer": "paratext",
+          "text": "少名彦名命三十六法和薬書",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "彦",
+                "彥"
+              ],
+              "reason": "草寫，上部點畫連筆，彦與彥的寫法無法區分"
+            },
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "名",
+                "石"
+              ],
+              "reason": "夕部壓扁，外形近石，但與第二字名同構，暫作名"
+            },
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "薬",
+                "藥"
+              ],
+              "reason": "艸頭下部草略，正字與新字形難以確定"
+            },
+            {
+              "offset": 11,
+              "length": 1,
+              "candidates": [
+                "書"
+              ],
+              "reason": "末字貼近題簽下緣，下部筆畫局促"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            648,
+            122,
+            822,
+            862
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p001-c002",
+          "layer": "modern-mark",
+          "text": "富",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "富"
+              ],
+              "reason": "只露出左側窄邊，字形大致完整，但右半貼近邊緣"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": null,
+              "cause": "illegible",
+              "reason": "書標左上角小圓形印記太小又模糊，無法辨字"
+            },
+            {
+              "offset": 1,
+              "extent": null,
+              "cause": "occlusion",
+              "reason": "「富」以下有細小墨痕無法辨認，書標其餘部分轉入右緣，本幅看不到"
+            }
+          ],
+          "bbox": [
+            1338,
+            955,
+            1402,
+            1140
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p001-c003",
+          "layer": "paratext",
+          "text": "□",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [],
+              "reason": "只見側緣墨跡，字數和字形都不能確定"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": null,
+              "cause": "edge-on view",
+              "reason": "題簽或書背文字在本幅只露出側面，墨跡範圍約 y115–800，無法逐字讀錄"
+            }
+          ],
+          "bbox": [
+            1378,
+            115,
+            1400,
+            800
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p2",
+      "label": "館方影像 2",
+      "image_sha256": "ec149198105a7bad5045fb0edc2e5a14bf012abab39f50bf93031539202b40da",
+      "state": "reviewed",
+      "note": "全幅是攤開的整張書衣（藍布裝），只依本圖讀錄，未與他圖比對，所以不判斷是否重拍他面。左半是表紙，左上貼白紙題簽一枚，墨書一行十二字，末字「書」貼近題簽下緣。中央書背貼縱長題簽一條，墨書一行十四字，止於約 y612；約 y620–780 一段紙面破損起翹，看不到墨跡；下端約 y790–850 另書「一冊」。書背下段約 x810–912、y958–1112 貼館藏書標：四角各有小圓印字，上兩角可辨「京」「大」，下兩角不可辨；中框分三段，上段橫排「富士川本」，中段「ス」，下段「26」。書標上緣有橙紅色殘痕，書標上方約 y948–960 另有極小淡痕，都不能辨字，各自登記為未解。右半是裏表紙，藍布上確無文字，也沒有透墨或墨污。左緣與右緣各有兩條繫帶。下方和右方的比例尺及最右的色卡屬拍攝工具，不錄。無正文、細註、圈點、訓點或墨印（藏書印），未見具體操作內容。",
+      "columns": [
+        {
+          "id": "p002-c001",
+          "layer": "paratext",
+          "text": "少名彦名命三十六法和薬書",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "彦",
+                "彥"
+              ],
+              "reason": "草寫，看不出上部是「文」還是「立」"
+            },
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "薬",
+                "藥"
+              ],
+              "reason": "艸頭下部草略，依楽形暫定為薬"
+            },
+            {
+              "offset": 11,
+              "length": 1,
+              "candidates": [
+                "書"
+              ],
+              "reason": "末字貼近題簽下緣，下部筆畫局促"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            115,
+            122,
+            290,
+            860
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p002-c002",
+          "layer": "paratext",
+          "text": "少名彦名命三十六法和薬秘傳書",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "彦",
+                "彥"
+              ],
+              "reason": "字小而且草寫"
+            },
+            {
+              "offset": 7,
+              "length": 1,
+              "candidates": [
+                "六"
+              ],
+              "reason": "與「十」「法」連筆擠壓"
+            },
+            {
+              "offset": 8,
+              "length": 1,
+              "candidates": [
+                "法"
+              ],
+              "reason": "草化近「ろ」形，依字形及表紙題簽暫定"
+            },
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "薬",
+                "藥"
+              ],
+              "reason": "字小，艸頭以下筆畫模糊"
+            },
+            {
+              "offset": 11,
+              "length": 1,
+              "candidates": [
+                "秘",
+                "祕"
+              ],
+              "reason": "偏旁草略，不能分辨禾旁還是示旁"
+            },
+            {
+              "offset": 12,
+              "length": 1,
+              "candidates": [
+                "傳",
+                "伝"
+              ],
+              "reason": "右旁草寫，傳、伝兩形難分"
+            },
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "書"
+              ],
+              "reason": "末字下部靠近紙面破損處"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 14,
+              "extent": null,
+              "cause": "damage",
+              "reason": "「書」字下方約 y620–780 題簽破損起翹，看不到墨跡，不能判斷原來有沒有字"
+            }
+          ],
+          "bbox": [
+            845,
+            115,
+            890,
+            612
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p002-c003",
+          "layer": "paratext",
+          "text": "一冊",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "冊",
+                "册"
+              ],
+              "reason": "字小，異體難分"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            855,
+            785,
+            890,
+            850
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p002-c004",
+          "layer": "modern-mark",
+          "text": "京大□□",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [],
+              "reason": "下左圓印字極小極淡，看不到可辨部件"
+            },
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [],
+              "reason": "下右圓印字極小極淡，看不到可辨部件"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 2,
+              "extent": 2,
+              "cause": "illegible",
+              "reason": "書標下兩角小圓印字，超出本圖解析度"
+            }
+          ],
+          "bbox": [
+            810,
+            958,
+            912,
+            1112
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p002-c005",
+          "layer": "modern-mark",
+          "text": "□",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [],
+              "reason": "紅痕殘缺，連是否為印字也不能確定"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": 1,
+              "cause": "faded stamp",
+              "reason": "上緣紅色殘痕不能辨字"
+            }
+          ],
+          "bbox": [
+            812,
+            958,
+            875,
+            970
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p002-c006",
+          "layer": "modern-mark",
+          "text": "□",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [],
+              "reason": "痕跡極小，連是否為文字也不能確定"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": 1,
+              "cause": "illegible",
+              "reason": "極小淡痕超出本圖解析度"
+            }
+          ],
+          "bbox": [
+            855,
+            948,
+            885,
+            960
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p002-c007",
+          "layer": "modern-mark",
+          "text": "富士川本",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 2,
+              "candidates": [
+                "士川"
+              ],
+              "reason": "「士川」擠在一格，形似單字"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            836,
+            986,
+            886,
+            1014
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p002-c008",
+          "layer": "modern-mark",
+          "text": "ス",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "ス",
+                "又"
+              ],
+              "reason": "筆畫簡略，片假名ス和漢字又難分"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            848,
+            1018,
+            882,
+            1048
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p002-c009",
+          "layer": "modern-mark",
+          "text": "26",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "6",
+                "8"
+              ],
+              "reason": "手寫末位上部收筆不清"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            848,
+            1052,
+            884,
+            1082
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p3",
+      "label": "館方影像 3",
+      "image_sha256": "adf597e39c3b4bb1a99c627736c5cb8f9009fbd9e01412bd144b572f95ad20ed",
+      "state": "reviewed",
+      "note": "全幅是線裝冊子的表紙，平放拍攝。右側是綴線和書背。右邊和下方的比例尺、右側的色票都不屬於底本。表紙左上用墨直接寫了一行外題大字，未見另貼題簽，也沒有細註和圈點。右上角貼有藏書標籤，標籤四周有剝損和污漬。標籤左邊，表紙中上部約 980–1042,150–256 處有一個單獨的淡墨鈎形記號。表紙中下部只有零星墨點、斑污和磨損：約 780,1050、1010,1050 兩處，約 1160,1070–1130 一道墨痕，約 720,490 附近幾個小點，題字下段左側約 615–640,680–720 一處淡擦痕，上緣約 700,78 一處微痕。這些都不成字。未見透墨，未見墨印。全幅已遍覽，沒有未讀部位，共一行外題、一張標籤、一個記號。",
+      "columns": [
+        {
+          "id": "p003-c001",
+          "layer": "paratext",
+          "text": "少名彦名命三十六法和藥德秘書",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "少",
+                "出"
+              ],
+              "reason": "草寫，上部點畫連筆；整體近少，但不能完全排除出"
+            },
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "彦",
+                "彥"
+              ],
+              "reason": "草寫，看不出是哪一個異體"
+            },
+            {
+              "offset": 11,
+              "length": 1,
+              "candidates": [
+                "德",
+                "徳",
+                "傳"
+              ],
+              "reason": "左邊是彳或亻形，右下有心形點畫，近德；未見傳字右旁應有的寸形。first 軌說 p004 內題作傳，但本批只看這一圖，無法核對"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            612,
+            90,
+            722,
+            790
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p003-c002",
+          "layer": "modern-mark",
+          "text": "富士川本ス26",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "ス",
+                "ヌ"
+              ],
+              "reason": "標籤中格是手寫假名，筆畫簡略；圖上近ス，但有一短筆可疑"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1200,
+            110,
+            1305,
+            262
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p003-c003",
+          "layer": "modern-mark",
+          "text": "□",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "3",
+                "う"
+              ],
+              "reason": "單獨一道淡墨鈎形記號，筆畫太少，看不出是數字、假名還是墨痕；層別也不能確定是原有還是後加"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": 1,
+              "cause": "illegible",
+              "reason": "只有一個鈎形加一道下撇，無法可靠釋讀"
+            }
+          ],
+          "bbox": [
+            980,
+            150,
+            1042,
+            256
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p4",
+      "label": "館方影像 4",
+      "image_sha256": "3d29290bd7cacad9c6f7940b1026fa5ed675e459bfaa469c47deb675a1d0d68b",
+      "state": "reviewed",
+      "note": "這一幅是攤開的兩個半葉（左半葉約 x250–990，右半葉約 x990–1730，上下約 y120–1250）。右側 x1835–1960、y310–1010 是現代拍攝用的色卡，上面沒有文字，不列入 units。左半葉是本文首葉，墨書直行，由右至左共五行。第一行是內題，行首有○，○壓在大朱印左下緣。第二行行首也有○，行內在知／和、地／宇、留／波之間空出大段，按規約不補標點，空格也不錄。第三至第五行行內夾寫偏右的小字。第三行小字在 offset 7 波、11 乃、13 仁，還有 10、15 兩處〻。第四行小字在 offset 1、4 的〻，5 手，13 尓，14 志。第五行小字在 offset 5 手、10 仁、13 波、18 波，首字波高出全行。這些小字都是行內夾寫，按行序錄入，沒有另立細註。左半葉有黑色橢圓登錄印一方、朱印五方。透墨分開登記，不錄入：第一、二行之間 x680–800、y330–1100 有反向淡墨字跡，第二、三行之間 x530–590 也有零星淡墨。右半葉沒有本面文字，只在右上 x1600–1720、y320–720 一帶有反面透墨，也不釋讀。其他紙面情況：中縫下方 x930–1060、y1180–1245 有紙損蝕；小孔見於左半葉約 (280,1078)、中縫兩側約 (1050,1108) 和 (1553,1108)，右半葉右緣約 (1700,858) 一帶也有小點，可能是蟲孔或污點。全幅沒有見到獨立的圈點、訓點或側記，也沒有題簽和圖旁題字。內容是以和文記述的血脈（血須地）、手指按壓之類文字，沒有見到具體的高危生物操作。",
+      "columns": [
+        {
+          "id": "p004-c001",
+          "layer": "body",
+          "text": "○吹彦名命三十六法和藥傳秘書",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "吹"
+              ],
+              "reason": "左旁口、右旁欠的形都看得見，但右上和朱印下緣相接；圖上的筆畫不支持「少」"
+            },
+            {
+              "offset": 8,
+              "length": 1,
+              "candidates": [
+                "法",
+                "沄"
+              ],
+              "reason": "字形寫作氵加云，這是法的常見草略形，按法錄入，保留原形的疑問"
+            },
+            {
+              "offset": 12,
+              "length": 1,
+              "candidates": [
+                "秘",
+                "祕"
+              ],
+              "reason": "偏旁草寫，看似禾旁"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            815,
+            255,
+            890,
+            865
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p004-c002",
+          "layer": "body",
+          "text": "○血頂知和加地宇加倍留波也之",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "頂",
+                "須"
+              ],
+              "reason": "右旁是頁，左旁寫成丁形的簡筆，可能是須字彡旁的草略；字面上更像頂"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            595,
+            325,
+            670,
+            1085
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p004-c003",
+          "layer": "body",
+          "text": "宇加倍留血頂地波宇木〻乃海仁多〻与倍留加",
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "頂",
+                "須"
+              ],
+              "reason": "和第二行 offset 2 是同一字形，按同形同錄的原則錄作頂"
+            },
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "〻",
+                "ゝ"
+              ],
+              "reason": "小字疊符寫成兩短畫，像二の字点"
+            },
+            {
+              "offset": 15,
+              "length": 1,
+              "candidates": [
+                "〻",
+                "ゝ"
+              ],
+              "reason": "同上"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            455,
+            365,
+            522,
+            1105
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p004-c004",
+          "layer": "body",
+          "text": "加〻宇木〻手押加如久指乃力尓志至志津武礼",
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "手",
+                "乎"
+              ],
+              "reason": "夾寫小字，筆畫簡略"
+            },
+            {
+              "offset": 8,
+              "length": 1,
+              "candidates": [
+                "如",
+                "加"
+              ],
+              "reason": "左旁是女形、右旁是口，圖上更接近如"
+            },
+            {
+              "offset": 15,
+              "length": 1,
+              "candidates": [
+                "至",
+                "亙"
+              ],
+              "reason": "上下橫畫連寫，中間有轉折，字形接近亙也接近至"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            380,
+            365,
+            450,
+            1170
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p004-c005",
+          "layer": "body",
+          "text": "波形无之指手多於也加仁奈勢波形在留是波内",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "无",
+                "旡",
+                "元"
+              ],
+              "reason": "末筆鈎向不清楚"
+            },
+            {
+              "offset": 12,
+              "length": 1,
+              "candidates": [
+                "勢",
+                "勞"
+              ],
+              "reason": "上部寫得連綿，下部是力形"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            298,
+            365,
+            380,
+            1170
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p004-c006",
+          "layer": "imprint",
+          "text": "□186684大正7.3.31",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "京"
+              ],
+              "reason": "橢圓印頂部是圖案化的徽記，只能看出大略像京字"
+            },
+            {
+              "offset": 6,
+              "length": 1,
+              "candidates": [
+                "4"
+              ],
+              "reason": "末位數字右上方另有一個小符號，未計入"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": 1,
+              "cause": "stylized-emblem",
+              "reason": "印頂的紋飾無法確讀，左右兩側的⊐形是裝飾框，沒有文字"
+            }
+          ],
+          "bbox": [
+            340,
+            135,
+            592,
+            298
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p004-c007",
+          "layer": "imprint",
+          "text": "京都帝國大學圖書之印",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 10,
+              "candidates": [],
+              "reason": "朱文篆書方印，右下和內題行首相疊，只能看出部分部件，按印式推讀"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            655,
+            130,
+            890,
+            362
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p004-c008",
+          "layer": "imprint",
+          "text": "富士川氏藏",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            890,
+            168,
+            982,
+            398
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p004-c009",
+          "layer": "imprint",
+          "text": "富士川游寄贈",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            930,
+            553,
+            995,
+            792
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p004-c010",
+          "layer": "imprint",
+          "text": "静廬",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "静",
+                "靜"
+              ],
+              "reason": "右字右旁作争形，草篆"
+            },
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "廬",
+                "盧",
+                "處"
+              ],
+              "reason": "左字有广頭，內部筆畫糾纏"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            825,
+            803,
+            967,
+            937
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p004-c011",
+          "layer": "imprint",
+          "text": "□□□書",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "山",
+                "出"
+              ],
+              "reason": "右上字只看得出山形的部件"
+            },
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "宮",
+                "官"
+              ],
+              "reason": "右下字上部像宀，下部有方框"
+            },
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [],
+              "reason": "左上字的篆書筆畫無法分辨"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": 3,
+              "cause": "seal-script",
+              "reason": "朱文篆書四字印，按右行先、左行後的次序排列，前三字無法確讀，只有左下的書字可辨"
+            }
+          ],
+          "bbox": [
+            805,
+            948,
+            952,
+            1140
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p5",
+      "label": "館方影像 5",
+      "image_sha256": "ce676ed550df47c4ab5c187f04e91e5685e2001256ed93a393829664e4a8ea33",
+      "state": "reviewed",
+      "note": "全幅是一張攤開的兩半葉。右側約x1830–1960有現代色標，不屬底本，也沒有文字。右半葉（約x1100–1700）有正文8行，從右往左讀。左半葉依次是：正文2行（x≈765–910）、行頭小字「奈利」1行（x≈700–745）、朱圈標目「○波也之」1行（x≈610–670）；x≈540–600之間只見背面反字透墨，沒有本面文字；再往左是正文3行（x≈300–530）。全幅共15個文字欄，另有藏印1方。正文大字中夾寫的假名用小字，照原來位置併入body。全幅沒有雙行細註、題簽或柱題。右半葉上方約x1385–1610、y120–290有淡墨圓形藏印，印文看不清。右半葉約x1000–1390、y130–700有淡方框形墨痕和鏡像淡字，判為背面透墨。左半葉中部約x540–960、y300–1180也有反面透墨，都不錄文。左緣約x250–275、y300–340有淡殘字痕，判為鄰葉透墨或殘墨，不錄。墨點在約x278,y1078及x940,y1110；短畫在約x1045–1090,y1115–1135；下端書口約x930–1050,y1180–1250有蟲蛀紙損，這些都不是文字。各欄欄頭、欄尾都已讀到，沒有未讀部位，也沒有高危操作內容。",
+      "columns": [
+        {
+          "id": "p005-c001",
+          "layer": "body",
+          "text": "乃頭乎奈加礼由久奈利古能宇加倍留毛乃波陽",
+          "uncertainties": [
+            {
+              "offset": 11,
+              "length": 1,
+              "candidates": [
+                "能",
+                "於"
+              ],
+              "reason": "小字略體作䏻形"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1630,
+            270,
+            1700,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c002",
+          "layer": "body",
+          "text": "乃氣天先成留奈利人乎病之武留仁至弖波血須",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "氣",
+                "気"
+              ],
+              "reason": "小字，內部筆畫簡省"
+            },
+            {
+              "offset": 16,
+              "length": 1,
+              "candidates": [
+                "弖",
+                "互",
+                "氐"
+              ],
+              "reason": "小字作互形"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1555,
+            275,
+            1625,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c003",
+          "layer": "body",
+          "text": "知宇津気頭挙良須濃褻阿利妄語乎成ミ日久畱",
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "挙",
+                "擧"
+              ],
+              "reason": "草化字形，上部不清"
+            },
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "褻",
+                "熱",
+                "勢"
+              ],
+              "reason": "上部從埶，下部連筆，衣／灬／力不能確定"
+            },
+            {
+              "offset": 16,
+              "length": 1,
+              "candidates": [
+                "ミ",
+                "〻",
+                "之"
+              ],
+              "reason": "小字兩點形，可能是假名或重複符"
+            },
+            {
+              "offset": 17,
+              "length": 1,
+              "candidates": [
+                "日",
+                "目"
+              ],
+              "reason": "內部橫畫數不清"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1480,
+            320,
+            1555,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c004",
+          "layer": "body",
+          "text": "免木風多之宇加美波也木波濃褻奈利宇加美於",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "之",
+                "ミ"
+              ],
+              "reason": "小字草化"
+            },
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "褻",
+                "熱",
+                "勢"
+              ],
+              "reason": "與前一行同形字，下部不清"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1405,
+            320,
+            1480,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c005",
+          "layer": "body",
+          "text": "曽木波雨露仁病武奈利風乎痛奈利宇加美宇津",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1330,
+            320,
+            1405,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c006",
+          "layer": "body",
+          "text": "多畱波夏乃氣人乎破留奈里宇加美木比志木波",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1255,
+            320,
+            1330,
+            1175
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c007",
+          "layer": "body",
+          "text": "風止美困象乃氣奈利宇加美宇津気多畱波心宇",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "困",
+                "囷",
+                "圓",
+                "圖"
+              ],
+              "reason": "粗墨，框內筆畫擁擠"
+            },
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "象",
+                "彖"
+              ],
+              "reason": "粗墨，下部連筆"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1180,
+            320,
+            1255,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c008",
+          "layer": "body",
+          "text": "都気弖濃褻奈利苐乎皷波宇加美知良計多利小",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "弖",
+                "互",
+                "氐"
+              ],
+              "reason": "小字作互形"
+            },
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "褻",
+                "熱",
+                "勢"
+              ],
+              "reason": "與前文同形字"
+            },
+            {
+              "offset": 7,
+              "length": 1,
+              "candidates": [
+                "苐",
+                "弟",
+                "吊",
+                "芍"
+              ],
+              "reason": "草寫，字頭不清"
+            },
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "皷",
+                "鼓",
+                "破"
+              ],
+              "reason": "左右部件連筆"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1100,
+            320,
+            1180,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c009",
+          "layer": "imprint",
+          "text": "□",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [],
+              "reason": "印文褪淡，字數和字形都無法確定"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "全印文",
+              "cause": "淡墨褪色",
+              "reason": "印影過淡，只能看到輪廓和行列"
+            }
+          ],
+          "bbox": [
+            1385,
+            120,
+            1610,
+            290
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p005-c010",
+          "layer": "body",
+          "text": "便止ミ广流奈利宇加倍留毛能忽仁畱留波人乃",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "ミ",
+                "〻",
+                "之"
+              ],
+              "reason": "小字兩點形"
+            },
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "广",
+                "疒",
+                "云"
+              ],
+              "reason": "筆畫簡省"
+            },
+            {
+              "offset": 12,
+              "length": 1,
+              "candidates": [
+                "能",
+                "於"
+              ],
+              "reason": "小字略體"
+            },
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "忽",
+                "怨",
+                "恐"
+              ],
+              "reason": "上部草化"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            840,
+            285,
+            910,
+            1170
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c011",
+          "layer": "body",
+          "text": "目加禮留奈利氣佐ミ天地乃中尓多ミ依比弖成",
+          "uncertainties": [
+            {
+              "offset": 8,
+              "length": 1,
+              "candidates": [
+                "ミ",
+                "〻",
+                "之"
+              ],
+              "reason": "小字兩點形"
+            },
+            {
+              "offset": 15,
+              "length": 1,
+              "candidates": [
+                "ミ",
+                "〻",
+                "之"
+              ],
+              "reason": "小字兩點形"
+            },
+            {
+              "offset": 18,
+              "length": 1,
+              "candidates": [
+                "弖",
+                "互",
+                "氐"
+              ],
+              "reason": "小字作互形"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            765,
+            300,
+            835,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c012",
+          "layer": "body",
+          "text": "奈利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            700,
+            320,
+            745,
+            385
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c013",
+          "layer": "body",
+          "text": "○波也之",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            610,
+            330,
+            670,
+            495
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c014",
+          "layer": "body",
+          "text": "人乃血須知乃行久古疊四十九度仁取留陰仁二",
+          "uncertainties": [
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "疊",
+                "畳",
+                "曡"
+              ],
+              "reason": "粗墨，字頭部件連成一團"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            455,
+            280,
+            530,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c015",
+          "layer": "body",
+          "text": "十四度陽仁二十四度夜晝行合弖一度一日一夜",
+          "uncertainties": [
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "晝",
+                "畫"
+              ],
+              "reason": "中部筆畫密集"
+            },
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "弖",
+                "互",
+                "氐"
+              ],
+              "reason": "小字作互形"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            385,
+            280,
+            460,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p005-c016",
+          "layer": "body",
+          "text": "一方三千三百四十息氣乎人止須伊弖伊留間尓",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "方",
+                "万"
+              ],
+              "reason": "字形作方，可能是万的寫法"
+            },
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "三",
+                "五"
+              ],
+              "reason": "橫畫之間有連筆"
+            },
+            {
+              "offset": 15,
+              "length": 1,
+              "candidates": [
+                "弖",
+                "互",
+                "氐"
+              ],
+              "reason": "小字作互形"
+            },
+            {
+              "offset": 18,
+              "length": 1,
+              "candidates": [
+                "間",
+                "閭",
+                "尙"
+              ],
+              "reason": "門框內部件不清"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            300,
+            280,
+            385,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p6",
+      "label": "館方影像 6",
+      "image_sha256": "7e0fa4e26fb9222996f034031e5ef5648d44370aceb6d6ac17daadb060c150a6",
+      "state": "reviewed",
+      "note": "全幅是一張攤開的兩個半葉。右側約x1830–1960有現代色標，不屬底本，也沒有文字。第一軌說色標在左側，這是錯的。右半葉約x990–1730：正文7行，其中第4行行頭有朱圈標目「○於曽之」，同一行下段另有「志津免留」，兩者分開立項；第3行只寫到約y645，第7行只寫到約y860。左半葉約x250–960：朱圈標目「○志津免留」1行，正文7行。大字和小字萬葉假名夾寫，小字依原位併入正文；沒有另起一行的細註。未見題簽、柱題、版心或藏印。朱筆○兩處：右半葉約(1425,345)，左半葉約(865,340)，已作為「○」寫入標目文字，不另列 marks。右半葉約x1060–1520、y300–1180之間有反面透墨的鏡像淡字，不錄。小墨點：約(965,555)、(870,555)、(1530,690)，形狀像點或短撇，不成字，也不能確定是訓點，不錄入文字。下緣有孔痕或墨點（約x280,y1075；x940,y1110；x1035,y1110），訂口下端約x940–1040、y1190–1250有紙損，都不是文字。各行都已讀到欄底，沒有未讀部位。全幅沒有高危操作內容。",
+      "columns": [
+        {
+          "id": "p006-c001",
+          "layer": "body",
+          "text": "六津流礼由久乎波也之止云奈利病宇知仁在留",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1635,
+            265,
+            1700,
+            1185
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c002",
+          "layer": "body",
+          "text": "火熾波指乎波志久波志免須恵比止之木波肺乃",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "熾",
+                "燈",
+                "爈"
+              ],
+              "reason": "右旁草化，墨重，筆畫交疊"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1555,
+            320,
+            1625,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c003",
+          "layer": "body",
+          "text": "内与里病乃出奈利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1470,
+            320,
+            1540,
+            650
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c004",
+          "layer": "body",
+          "text": "○於曽之",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1400,
+            320,
+            1452,
+            480
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c005",
+          "layer": "body",
+          "text": "志津免留",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1400,
+            785,
+            1452,
+            955
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c006",
+          "layer": "body",
+          "text": "病事乃臓中尓在弖血須地乎志弖二度奈加留三",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1320,
+            325,
+            1395,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c007",
+          "layer": "body",
+          "text": "度奈加留伊弖伊留氣息仁於多流波堅久於曽之",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1245,
+            325,
+            1320,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c008",
+          "layer": "body",
+          "text": "宇津氣古倍多流波由良由良之",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "氣",
+                "気"
+              ],
+              "reason": "內部筆畫連寫，繁省難以確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1170,
+            325,
+            1245,
+            860
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c009",
+          "layer": "body",
+          "text": "○志津免留",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            840,
+            320,
+            900,
+            535
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c010",
+          "layer": "body",
+          "text": "須地保祢止乃間尓流留外知弖内堅之不久呂仁",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "祢",
+                "袮",
+                "禰"
+              ],
+              "reason": "偏旁示和衤不易分辨"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            765,
+            320,
+            835,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c011",
+          "layer": "body",
+          "text": "佐〻禮乎盛加如久地後仁佐多麻留奈利由比挙",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "〻",
+                "ミ",
+                "弖"
+              ],
+              "reason": "小字兩點形，判為疊字符號"
+            },
+            {
+              "offset": 19,
+              "length": 1,
+              "candidates": [
+                "挙",
+                "擧",
+                "峯",
+                "拳"
+              ],
+              "reason": "行末字上部草化，下部連筆"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            690,
+            320,
+            765,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c012",
+          "layer": "body",
+          "text": "礼波形无久志津武禮波形在里志津免留波宇智",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "无",
+                "旡",
+                "死"
+              ],
+              "reason": "字形簡省，外形近死"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            615,
+            320,
+            690,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c013",
+          "layer": "body",
+          "text": "尓也目留曽心氣宇津氣奴留志津美止〻古保留",
+          "uncertainties": [
+            {
+              "offset": 16,
+              "length": 1,
+              "candidates": [
+                "〻",
+                "ミ",
+                "弖"
+              ],
+              "reason": "小字兩點形，判為疊字符號"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            535,
+            295,
+            610,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c014",
+          "layer": "body",
+          "text": "水止湯止波与波久志津武雨露仁伊多免畱波由",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "湯",
+                "帰",
+                "歸"
+              ],
+              "reason": "草寫，左旁三點和帰的左旁相近"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            455,
+            300,
+            530,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c015",
+          "layer": "body",
+          "text": "畱久志津武脂乃也麻比波於曽木止波也木止宇",
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "脂",
+                "脉",
+                "惜",
+                "皆"
+              ],
+              "reason": "左旁月或忄難以分辨，右旁草化，上下部件不清"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            375,
+            300,
+            450,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p006-c016",
+          "layer": "body",
+          "text": "加倍留止志津目留止乃分乎弖留毛弖志留毛能奈",
+          "uncertainties": [
+            {
+              "offset": 11,
+              "length": 2,
+              "candidates": [
+                "乎弖",
+                "弖乎"
+              ],
+              "reason": "兩個小字左右並列，讀序不明"
+            },
+            {
+              "offset": 19,
+              "length": 1,
+              "candidates": [
+                "能",
+                "䏻"
+              ],
+              "reason": "小字略體作䏻形"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            295,
+            300,
+            370,
+            1180
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p7",
+      "label": "館方影像 7",
+      "image_sha256": "5d5ab7f2bf1d7298f6474dfbe4e0988ce0a2fb7b25520f5ab850d55f69f26ebe",
+      "state": "reviewed",
+      "note": "全幅是一張攤開冊子的左右兩面，放在灰色底板上，右側另有色標。右半面只有上段4行墨書，由右至左為：良之、○分地、長行「又一時尓止〻麻里麻多木多利佐多麻良奴毛乃」、麻加流。長行直寫到約y1185，左右兩軌所給的下界990偏短，已改正。右半面其餘部分（約x1040–1400及下段）全是反面透過來的淡墨反字，不錄為本面文字；約(1160,905)及(1540,1005)的淡色鉤形也屬透墨。左半面上段有8行正文，由右至左為：恵也美、弘介良、世麻世利、波世智、波麻於保恵、波麻阿加奈、加志良、久呂久須。另有2條小字細註：於保阿良岐在加志良左下，与呂比在久呂久須左下。前一軌稱上段7行，屬計數錯誤，實際是8行。左半面下段有5行：津知多良、土利阿之、佐久良加波、○阿津身、乃良恵。朱圈共5處，分別在分地、恵也美、波世智、加志良、阿津身的字頭，以○錄入text開頭。後一軌稱6處，與圖不合。左面約x600–920的行間淡字為透墨，美字右下約(875,620)的淡色似知字也屬透墨，均不錄。中縫約(970,560)有釘線，下緣約(240,1210)、(1030,1210)有線頭；約(275,1075)、(430,1105)、(237,1110)、(1020,1075)、(1500,1075)有小孔或墨點，屬污點或孔洞，不是文字。整幅未見墨印、題簽、欄框或柱題。全幅已遍覽，沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p007-c001",
+          "layer": "body",
+          "text": "良之",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1610,
+            315,
+            1675,
+            360
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c002",
+          "layer": "body",
+          "text": "○分地",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "分",
+                "介"
+              ],
+              "reason": "上部撇捺草寫，分和介形近"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1550,
+            340,
+            1602,
+            445
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c003",
+          "layer": "body",
+          "text": "又一時尓止〻麻里麻多木多利佐多麻良奴毛乃",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "尓"
+              ],
+              "reason": "小字偏書行右，形近尓，筆畫細小"
+            },
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "〻",
+                "ゝ"
+              ],
+              "reason": "止下兩小點，為重複符號，形態近〻"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1460,
+            380,
+            1530,
+            1185
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c004",
+          "layer": "body",
+          "text": "麻加流",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1395,
+            290,
+            1458,
+            410
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c005",
+          "layer": "body",
+          "text": "○恵也美",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            840,
+            390,
+            890,
+            590
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c006",
+          "layer": "body",
+          "text": "弘介良",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "弘",
+                "仏"
+              ],
+              "reason": "首字草略，左旁弓形與亻形難分"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            755,
+            390,
+            808,
+            510
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c007",
+          "layer": "body",
+          "text": "世麻世利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            680,
+            435,
+            730,
+            550
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c008",
+          "layer": "body",
+          "text": "○波世智",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            600,
+            405,
+            660,
+            595
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c009",
+          "layer": "body",
+          "text": "波麻於保恵",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            530,
+            365,
+            585,
+            610
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c010",
+          "layer": "body",
+          "text": "波麻阿加奈",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "奈",
+                "柰"
+              ],
+              "reason": "末字下部筆畫連寫"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            455,
+            365,
+            510,
+            620
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c011",
+          "layer": "body",
+          "text": "○加志良",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            385,
+            435,
+            435,
+            595
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c012",
+          "layer": "note",
+          "text": "於保阿良岐",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "於",
+                "於〻"
+              ],
+              "reason": "於右側兩點可能是字形的一部分，也可能是重複符號"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            340,
+            555,
+            382,
+            712
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p007-c013",
+          "layer": "body",
+          "text": "久呂久須",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "須",
+                "頂"
+              ],
+              "reason": "末字左旁簡略，未見明確彡形"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            298,
+            375,
+            342,
+            540
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c014",
+          "layer": "note",
+          "text": "与呂比",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "与",
+                "宇",
+                "乎"
+              ],
+              "reason": "小字首字筆畫簡略"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            285,
+            555,
+            325,
+            648
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p007-c015",
+          "layer": "body",
+          "text": "津知多良",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            760,
+            760,
+            810,
+            950
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c016",
+          "layer": "body",
+          "text": "土利阿之",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "土",
+                "士",
+                "止"
+              ],
+              "reason": "橫畫長短難辨，又有附加點"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            680,
+            765,
+            735,
+            945
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c017",
+          "layer": "body",
+          "text": "佐久良加波",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            535,
+            765,
+            595,
+            995
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c018",
+          "layer": "body",
+          "text": "○阿津身",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            395,
+            725,
+            442,
+            910
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c019",
+          "layer": "body",
+          "text": "乃良恵",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            305,
+            815,
+            355,
+            910
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p8",
+      "label": "館方影像 8",
+      "image_sha256": "76067bba2312105c062178d5b24119dc070980db7b260b55dca1d851aebc6b36",
+      "state": "reviewed",
+      "note": "全幅是灰底上攤開的一張冊子對開兩面，右邊另有色標，色標不屬本書。右半面上段8行，由右至左為宇多奈到保寳乃加波；下段5行，佔第1、2、4、5、8行位，第3、6、7行位下段無本面字，只見反面透墨。左半面上段8行，由右至左為波〻木〻乃味到弘介良；下段6行，佔第1、2、4、5、6、8行位，第3、7行位下段只見透墨。左面「乃味」「乃実」字形較小，但仍在正文行內，不是雙行細註；全幅沒有細註。朱圈○共4處，各在一行行頭，佔一字位置，已錄入 text，不在 marks 另外重加。右面「氣宇津氣」行頭朱圈內有淡墨痕，判為透墨，不錄成字。兩面行間、右面天頭附近（約1560-1600,280-340，有似「又」「一」的淡影）、右面下段（約1170-1300,740-1000）及左面下段空行位都有反面透墨或鏡像淡字，不錄為本面文字。中縫約910-990,545-570有釘線痕。左面下緣（約236,1110、278,1075、432,1105）、左面約372,665、右面下緣（約1000,1070、1028,1200）及右面天頭約1078,212有小污點或蟲蛀點，不是文字。全幅沒有墨印、題簽、欄框或柱題。讀錄次序為右面上段、右面下段、左面上段、左面下段，每段都由右至左。全幅已遍查，沒有未讀位置；看不清的字已列入 uncertainties。",
+      "columns": [
+        {
+          "id": "p008-c001",
+          "layer": "body",
+          "text": "宇多奈",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1615,
+            355,
+            1670,
+            500
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c002",
+          "layer": "body",
+          "text": "於牟奈久佐",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1545,
+            370,
+            1600,
+            585
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c003",
+          "layer": "body",
+          "text": "○氣宇津氣",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1470,
+            410,
+            1530,
+            635
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c004",
+          "layer": "body",
+          "text": "夜和良久佐",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1395,
+            365,
+            1450,
+            585
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c005",
+          "layer": "body",
+          "text": "加保利木",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1320,
+            365,
+            1375,
+            540
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c006",
+          "layer": "body",
+          "text": "夜世世利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1245,
+            365,
+            1300,
+            545
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c007",
+          "layer": "body",
+          "text": "○久多利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1170,
+            430,
+            1225,
+            595
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 4,
+              "kind": "side-line",
+              "form": "淡墨細縱線",
+              "position": "利字左側（約1203-1208,540-580）",
+              "certainty": "low",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p008-c008",
+          "layer": "body",
+          "text": "保寳乃加波",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "寳",
+                "寶",
+                "實"
+              ],
+              "reason": "可見宀頭、中段似缶或王、下段似貝，筆畫密集。原圖較近寳或寶，不似實的下部；第一軌讀作實，第二軌讀作寳。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1090,
+            365,
+            1150,
+            585
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 2,
+              "kind": "unidentified-stroke",
+              "form": "小∧形墨筆",
+              "position": "寳字左下、乃字左上（約1105-1120,485-500）",
+              "certainty": "low",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p008-c009",
+          "layer": "body",
+          "text": "加保與",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1615,
+            765,
+            1675,
+            900
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c010",
+          "layer": "body",
+          "text": "美久利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1540,
+            770,
+            1600,
+            900
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c011",
+          "layer": "body",
+          "text": "仏介良",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "仏",
+                "弘",
+                "比"
+              ],
+              "reason": "左旁在原圖較近亻，右旁為ム，但筆畫草略，也可能是弘的簡寫。第一軌讀作弘，第二軌讀作仏。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1390,
+            765,
+            1450,
+            905
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c012",
+          "layer": "body",
+          "text": "加保與",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1320,
+            765,
+            1375,
+            900
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c013",
+          "layer": "body",
+          "text": "古米",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "米",
+                "朱"
+              ],
+              "reason": "次字上部有兩點，另似有短撇，中間是十字與左右撇點，形近米，也可能是朱。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1095,
+            775,
+            1145,
+            855
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c014",
+          "layer": "body",
+          "text": "波〻木〻乃味",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            830,
+            360,
+            890,
+            615
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c015",
+          "layer": "body",
+          "text": "阿加安豆岐",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            755,
+            360,
+            815,
+            590
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c016",
+          "layer": "body",
+          "text": "○加佐",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            680,
+            410,
+            735,
+            530
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c017",
+          "layer": "body",
+          "text": "夜末世利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            605,
+            360,
+            660,
+            540
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c018",
+          "layer": "body",
+          "text": "止利阿之",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            525,
+            360,
+            580,
+            540
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c019",
+          "layer": "body",
+          "text": "加久美",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            450,
+            360,
+            505,
+            495
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c020",
+          "layer": "body",
+          "text": "○因同",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "因",
+                "囙"
+              ],
+              "reason": "方框內的筆畫近大，但也可能是囙的寫法。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            380,
+            410,
+            430,
+            545
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c021",
+          "layer": "body",
+          "text": "弘介良",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "弘",
+                "仏",
+                "比"
+              ],
+              "reason": "左旁草略，原圖近弓形，但也可能是亻。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            300,
+            375,
+            355,
+            500
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c022",
+          "layer": "body",
+          "text": "波知須乃実",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            835,
+            770,
+            890,
+            1005
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c023",
+          "layer": "body",
+          "text": "加良須比之世",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            755,
+            770,
+            815,
+            1035
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c024",
+          "layer": "body",
+          "text": "於牟奈",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            605,
+            770,
+            660,
+            905
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c025",
+          "layer": "body",
+          "text": "阿麻比良〻木",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            525,
+            770,
+            590,
+            1040
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c026",
+          "layer": "body",
+          "text": "佐古比咩",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            455,
+            770,
+            505,
+            950
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c027",
+          "layer": "body",
+          "text": "广津保土",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "广",
+                "庐",
+                "比"
+              ],
+              "reason": "首字只見點、橫和左撇，是广形，可能為省寫。第二軌另提比，但原圖不似比。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            300,
+            775,
+            355,
+            950
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p9",
+      "label": "館方影像 9",
+      "image_sha256": "8fa4885c69521457ba279d10619b1c1a0ae7c63d62481f4ef193aee9a39c9578",
+      "state": "reviewed",
+      "note": "全幅是一個攤開的對頁，左右各半葉，中縫約在x≈985，約x≈905–1060、y≈540–575有白色訂線結。右側x≈1830–1960是現代色卡，不錄。兩個半葉都從右到左直書，分上段和下段。右半葉上段8欄（x≈1085–1675），下段4項；左半葉上段8欄（x≈305–895），下段4項（blind軌說左下段有5項，回圖後只見4項本面墨字），共24個單位。朱筆圓圈○作條目標記，右半葉2個（孚留、子宇武），左半葉3個（宇知伊多目留、與古祢、同）。blind軌說右半葉有3個，回圖後只見2個。各欄中的「乃」寫得較小，但仍在行內，照錄。沒有見到細註、藏印、題簽、版心或書名。兩半葉都有背面透墨淡影：右半葉約x≈1100–1440、y≈350–1030（包括乃良恵欄下約x≈1260、y≈530的淡字，以及x≈1430、y≈1015的淡字）；左半葉約x≈320–820、y≈350–1000。這些都只是透墨，不錄入正文。左半葉約x≈300、y≈380有一個小墨點，形狀不像訓點，不入marks。約x≈900–950、y≈670–700有一道淡斜痕，是紙面擦痕，不是文字。下緣有蟲孔、墨污和紙屑痕，約在y≈1050–1200（x≈275、430、760、1020、1535、1990附近），都沒有遮住文字。全幅已看完，沒有未讀的位置，也沒有高危操作內容。",
+      "columns": [
+        {
+          "id": "p009-c001",
+          "layer": "body",
+          "text": "阿利乃比婦岐",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1615,
+            355,
+            1675,
+            635
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c002",
+          "layer": "body",
+          "text": "佐古地咩",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "地",
+                "比"
+              ],
+              "reason": "左旁筆畫連寫，看起來像土；也可能是比的草寫"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1615,
+            770,
+            1675,
+            955
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c003",
+          "layer": "body",
+          "text": "木波多乃加波",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1540,
+            355,
+            1605,
+            625
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c004",
+          "layer": "body",
+          "text": "佐祢加津良乃実",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1540,
+            770,
+            1605,
+            1095
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c005",
+          "layer": "body",
+          "text": "加宇宇利伊知古",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1460,
+            355,
+            1525,
+            675
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c006",
+          "layer": "body",
+          "text": "○孚留",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "孚",
+                "乎",
+                "孕"
+              ],
+              "reason": "上部草化，下部像子，不能完全排除乎或孕"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1390,
+            400,
+            1455,
+            555
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c007",
+          "layer": "body",
+          "text": "加保利木",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1315,
+            355,
+            1375,
+            535
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c008",
+          "layer": "body",
+          "text": "也万世利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1305,
+            770,
+            1365,
+            955
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c009",
+          "layer": "body",
+          "text": "乃良恵",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "恵",
+                "惠",
+                "悪"
+              ],
+              "reason": "上部筆畫簡省，恵、惠、悪都可能"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1240,
+            355,
+            1295,
+            495
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c010",
+          "layer": "body",
+          "text": "○子宇武",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1165,
+            400,
+            1225,
+            590
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c011",
+          "layer": "body",
+          "text": "牟免保",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1085,
+            355,
+            1145,
+            495
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c012",
+          "layer": "body",
+          "text": "太知波奈",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1085,
+            765,
+            1145,
+            945
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c013",
+          "layer": "body",
+          "text": "加保利木",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            835,
+            350,
+            895,
+            530
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c014",
+          "layer": "body",
+          "text": "加保與",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            830,
+            755,
+            890,
+            895
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c015",
+          "layer": "body",
+          "text": "○宇知伊多目留",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            760,
+            390,
+            820,
+            715
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c016",
+          "layer": "body",
+          "text": "耶广世利",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "耶",
+                "邪"
+              ],
+              "reason": "左旁筆形介於耳與牙之間"
+            },
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "广",
+                "麻"
+              ],
+              "reason": "只見广頭，可能是麻的省寫"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            675,
+            350,
+            735,
+            535
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c017",
+          "layer": "body",
+          "text": "加保与",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            675,
+            760,
+            735,
+            895
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c018",
+          "layer": "body",
+          "text": "於保之",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            605,
+            350,
+            665,
+            485
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c019",
+          "layer": "body",
+          "text": "阿麻比良〻岐",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "〻",
+                "々",
+                "ゝ"
+              ],
+              "reason": "重複符號形體小而草，各種寫法難以確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            605,
+            765,
+            665,
+            1040
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c020",
+          "layer": "body",
+          "text": "○與古祢",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            525,
+            390,
+            585,
+            580
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c021",
+          "layer": "body",
+          "text": "桃乃核",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            450,
+            350,
+            510,
+            485
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c022",
+          "layer": "body",
+          "text": "加良桃乃実",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "桃",
+                "梂"
+              ],
+              "reason": "右旁筆畫較繁，和上欄的桃字略異"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            450,
+            760,
+            510,
+            995
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c023",
+          "layer": "body",
+          "text": "根奈之加津良乃實",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            380,
+            350,
+            435,
+            725
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c024",
+          "layer": "body",
+          "text": "○同",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "同",
+                "冋",
+                "回"
+              ],
+              "reason": "框內短畫簡省"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            305,
+            385,
+            360,
+            485
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p10",
+      "label": "館方影像 10",
+      "image_sha256": "c1c3ea2285639c5bd8ac29889757bea1bb711cb990684b840186f2997564947e",
+      "state": "reviewed",
+      "note": "全幅是攤開的對頁，左右各一個半葉。中縫約在x≈985，中縫中段約y≈540–575有白色訂線結。右側x≈1830–1960是現代色卡，不錄。右半葉（x≈1080–1710）右起直書8欄，第1欄分上下兩段；左半葉（x≈290–895）右起直書8欄，第1、2、4、5、6欄分上下兩段。朱筆○作條目標記，右半葉4個（第2、4、6、8欄），左半葉2個（第3、7欄），已按原位置錄入text。細註有幾處：右第3欄「男松」；右第4欄欄尾小字一個；右第6、8欄欄尾各有小字「尓」；右第7欄下方有兩條小字；左第1欄「久呂米」下方有雙行細註（右行「余按櫸十九」，左行「ヘキカ」）。右第1欄下段「美」後及右第4欄「加」「美」之間各有一個小墨點，用途不定，列入marks，display留空。左半葉x≈290、y≈375在「久」字左上方有一個小墨點，判不出是標記，不列marks。背面透墨分佈在右半葉約x≈1100–1500、y≈350–1050，左半葉約x≈380–820、y≈350–1000，淡灰色，不錄入。左上緣x≈855、y≈150有褐色污損或紙屑，下緣x≈270–760、y≈1040–1140有蟲孔和紙屑痕，都沒有遮住文字。沒有見到藏印、題簽或版心。全幅沒有未查的位置，也沒有高危操作內容。",
+      "columns": [
+        {
+          "id": "p010-c001",
+          "layer": "body",
+          "text": "堅宇以",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "以",
+                "汕"
+              ],
+              "reason": "字形左似氵、右似山，與本幅「以呂知」「以介良」同形，按萬葉假名用字取以，但字形未能確證"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1615,
+            355,
+            1675,
+            485
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c002",
+          "layer": "body",
+          "text": "於牟奈乃加美乃毛",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1625,
+            770,
+            1705,
+            1110
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 6,
+              "kind": "dot",
+              "form": "小墨點",
+              "position": "「美」字右下",
+              "certainty": "low",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p010-c003",
+          "layer": "body",
+          "text": "○歯伊多美",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1545,
+            400,
+            1605,
+            600
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c004",
+          "layer": "body",
+          "text": "松乃皮",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1465,
+            355,
+            1525,
+            520
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c005",
+          "layer": "note",
+          "text": "男松",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1490,
+            515,
+            1530,
+            575
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p010-c006",
+          "layer": "body",
+          "text": "○以呂知乃加美破",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "以",
+                "汕"
+              ],
+              "reason": "與第1欄末字同形，按萬葉假名用字取以"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1390,
+            400,
+            1455,
+            760
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 6,
+              "kind": "dot",
+              "form": "小墨點",
+              "position": "「加」「美」之間右側",
+              "certainty": "low",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p010-c007",
+          "layer": "note",
+          "text": "畾",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "畾",
+                "畱",
+                "啚",
+                "留"
+              ],
+              "reason": "欄尾小字，筆畫擠在一起，上部像田或罒，下部像兩個田"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1415,
+            755,
+            1450,
+            795
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p010-c008",
+          "layer": "body",
+          "text": "波婦豆加津良",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "豆",
+                "乏",
+                "旦"
+              ],
+              "reason": "中部筆畫簡省"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1315,
+            355,
+            1375,
+            625
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c009",
+          "layer": "body",
+          "text": "○口乃内乃伊多牟",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1240,
+            400,
+            1300,
+            770
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c010",
+          "layer": "note",
+          "text": "尓",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1265,
+            765,
+            1300,
+            800
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p010-c011",
+          "layer": "body",
+          "text": "鮎乃和多",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "和",
+                "知"
+              ],
+              "reason": "左旁禾、矢形近"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1160,
+            355,
+            1225,
+            560
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c012",
+          "layer": "note",
+          "text": "腸飯",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "腸",
+                "鵙",
+                "鴫",
+                "賜"
+              ],
+              "reason": "小字，左旁似月或目，右旁似昜"
+            },
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "飯",
+                "鮀",
+                "鮓",
+                "䭾"
+              ],
+              "reason": "小字，左旁食與魚難分，右旁似反或它"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1180,
+            590,
+            1230,
+            680
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p010-c013",
+          "layer": "note",
+          "text": "鰭飯",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "鰭",
+                "鰽",
+                "鰆"
+              ],
+              "reason": "小字，右旁耆形不清"
+            },
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "飯",
+                "鮀",
+                "鮓",
+                "䭾"
+              ],
+              "reason": "與上條第二字同形"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1180,
+            700,
+            1230,
+            795
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p010-c014",
+          "layer": "body",
+          "text": "○諸乃伊多美",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1085,
+            400,
+            1145,
+            690
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c015",
+          "layer": "note",
+          "text": "尓",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1105,
+            685,
+            1145,
+            720
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p010-c016",
+          "layer": "body",
+          "text": "久呂米",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            835,
+            355,
+            885,
+            495
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c017",
+          "layer": "note",
+          "text": "余按櫸十九",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "櫸",
+                "櫟",
+                "欅"
+              ],
+              "reason": "雙行細註，字很小；右旁筆畫密，像舉"
+            },
+            {
+              "offset": 3,
+              "length": 2,
+              "candidates": [
+                "十九"
+              ],
+              "reason": "字形極小，讀法待核"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            850,
+            550,
+            895,
+            665
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p010-c018",
+          "layer": "note",
+          "text": "ヘキカ",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 3,
+              "candidates": [
+                "ヘキカ",
+                "ヘキ力"
+              ],
+              "reason": "假名小字，筆畫簡短"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            820,
+            555,
+            860,
+            615
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p010-c019",
+          "layer": "body",
+          "text": "佐久良",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            838,
+            755,
+            892,
+            892
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c020",
+          "layer": "body",
+          "text": "知久佐",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            760,
+            352,
+            815,
+            487
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c021",
+          "layer": "body",
+          "text": "於保志",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            765,
+            765,
+            820,
+            895
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c022",
+          "layer": "body",
+          "text": "○子宇武麻倍乃智",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            685,
+            392,
+            745,
+            767
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c023",
+          "layer": "body",
+          "text": "邪麻世利",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "邪",
+                "耶"
+              ],
+              "reason": "左旁形在牙、耳之間"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            605,
+            352,
+            665,
+            530
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c024",
+          "layer": "body",
+          "text": "加保利木",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            605,
+            765,
+            665,
+            938
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c025",
+          "layer": "body",
+          "text": "以介良",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "以",
+                "汕",
+                "比",
+                "弘"
+              ],
+              "reason": "與右半葉第1、4欄同形"
+            },
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "介",
+                "分",
+                "尓"
+              ],
+              "reason": "上部人形，下部草化"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            525,
+            352,
+            585,
+            490
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c026",
+          "layer": "body",
+          "text": "加保与",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            530,
+            765,
+            590,
+            895
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c027",
+          "layer": "body",
+          "text": "美久利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            450,
+            352,
+            510,
+            488
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c028",
+          "layer": "body",
+          "text": "於牟奈加津良",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            455,
+            765,
+            525,
+            1045
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c029",
+          "layer": "body",
+          "text": "○宇美加多木",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            380,
+            392,
+            445,
+            665
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c030",
+          "layer": "body",
+          "text": "久禮乃於毛",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            300,
+            355,
+            360,
+            583
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p11",
+      "label": "館方影像 11",
+      "image_sha256": "cbadbecbf8f6d9df9e144cd720e687fb3f4d6bbd08bea3f5406c4a2c0fe81e90",
+      "state": "reviewed",
+      "note": "全幅是一張攤開的兩個半葉，紙面約在x 245–1725、y 120–1250。右側x 1830–1960有現代色卡，不屬古文。兩半葉都由右至左讀，各8欄，共16欄。右半葉欄心約在x 1645、1565、1490、1415、1340、1265、1190、1115；左半葉欄心約在x 865、780、710、630、555、480、405、325。版式是朱圈條目與頂格名目交替：朱圈條目從y≈420–505起，名目從y≈360起頂格。部分名目欄的下段（y 765–995）另寫一個名稱，第4、6、14、16欄都有。行內較小的乃、尓、乎、留、流、仁等字照原次序錄入正文。伊毛欄下的小字及比佐古宇利旁的小字「王瓜ノ丁」另列為note。朱圈共8個，右半葉在第1、3、5、7欄，左半葉在第9、11、13、15欄，已在text中以○記錄。第1欄頂上及第16欄根字左上各有一個短墨點，已列入marks，作低確定度處理。沒有看見藏印、題簽、版心題或葉碼。兩個半葉都有背面文字的透墨，右半葉主要在x 1100–1600，左半葉主要在x 330–960的欄間，均不能讀，也不錄。左半葉上方約(745,240)有一處淡痕，判為透墨。其他非文字痕跡：上緣蟲蝕約在(855,150)和(1105,150)，(590,205)有摺痕；中縫約(900–1060,545–575)有紙破損或捲曲；下緣(735,1040)和(1205,1040)有破損；(280,1065)、(1535,1100)、(1790,1065)有小孔或墨點；(1040,610)有小點。這些都不是文字。內容是病名與藥名的對照，只錄原文；沒有看見具體高危操作。",
+      "columns": [
+        {
+          "id": "p011-c001",
+          "layer": "body",
+          "text": "○俄尓息気多由留",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "気",
+                "氣"
+              ],
+              "reason": "略體，内部筆畫簡化，正字與略字不易分辨"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1615,
+            485,
+            1685,
+            860
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "ink-tick",
+              "form": "短斜墨點",
+              "position": "欄頭上方偏右，約(1660-1680,370-388)，位於朱圈之上",
+              "certainty": "low",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p011-c002",
+          "layer": "body",
+          "text": "岐布知根",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1540,
+            360,
+            1600,
+            540
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c003",
+          "layer": "body",
+          "text": "○水尓广加留",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "广",
+                "麻"
+              ],
+              "reason": "只見广頭形，可能是麻的略寫，原圖無法再細分"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1465,
+            485,
+            1520,
+            770
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c004",
+          "layer": "body",
+          "text": "岐布知根",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1390,
+            360,
+            1445,
+            540
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c005",
+          "layer": "body",
+          "text": "小牟岐和良",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1385,
+            790,
+            1440,
+            995
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c006",
+          "layer": "body",
+          "text": "○宇智豆伊多武",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "豆",
+                "弖",
+                "乎"
+              ],
+              "reason": "小字筆畫簡化，形近豆，也可能是弖的寫法"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1315,
+            485,
+            1370,
+            815
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c007",
+          "layer": "body",
+          "text": "奈留波志加美",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1240,
+            360,
+            1300,
+            655
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c008",
+          "layer": "body",
+          "text": "小武木粉",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1235,
+            765,
+            1290,
+            940
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c009",
+          "layer": "body",
+          "text": "○家鼠乃加武尓",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "鼠",
+                "鼡"
+              ],
+              "reason": "異體字形，下部簡化"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1160,
+            480,
+            1220,
+            800
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c010",
+          "layer": "body",
+          "text": "伊毛",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1088,
+            360,
+            1145,
+            440
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c011",
+          "layer": "note",
+          "text": "足界芋乃葉茎ナルヘキカ",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "足",
+                "是"
+              ],
+              "reason": "小字上部筆畫簡略"
+            },
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "界",
+                "見"
+              ],
+              "reason": "小字下半筆畫不清"
+            },
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "茎",
+                "莖"
+              ],
+              "reason": "略體"
+            },
+            {
+              "offset": 6,
+              "length": 1,
+              "candidates": [
+                "ナ",
+                "十"
+              ],
+              "reason": "作十形，假名或漢字不易定"
+            },
+            {
+              "offset": 7,
+              "length": 1,
+              "candidates": [
+                "ル",
+                "八",
+                "ハ"
+              ],
+              "reason": "二筆簡略，左撇右彎"
+            },
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "キ",
+                "ヰ"
+              ],
+              "reason": "小字橫筆數不清"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1090,
+            465,
+            1140,
+            885
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p011-c012",
+          "layer": "body",
+          "text": "○日乃水乎延留",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            840,
+            395,
+            895,
+            710
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c013",
+          "layer": "body",
+          "text": "比佐古宇利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            755,
+            365,
+            810,
+            620
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c014",
+          "layer": "note",
+          "text": "王瓜ノ丁",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "ノ",
+                "ヘ",
+                "〈"
+              ],
+              "reason": "只有單一折筆，字或符號不能確定"
+            },
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "丁",
+                "亅",
+                "下"
+              ],
+              "reason": "只有豎鉤加短橫，筆畫極簡"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            765,
+            660,
+            805,
+            790
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p011-c015",
+          "layer": "body",
+          "text": "○月乃水乎連留",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            690,
+            400,
+            745,
+            715
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c016",
+          "layer": "body",
+          "text": "津波目乃屎",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "波",
+                "汲"
+              ],
+              "reason": "右旁草化"
+            },
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "屎",
+                "尿"
+              ],
+              "reason": "尸下的部件細小，近米形"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            605,
+            360,
+            660,
+            590
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c017",
+          "layer": "body",
+          "text": "○双仁破留",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "双",
+                "又",
+                "叉"
+              ],
+              "reason": "左半筆畫輕淡"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            530,
+            405,
+            585,
+            620
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c018",
+          "layer": "body",
+          "text": "比津知",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            455,
+            360,
+            505,
+            490
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c019",
+          "layer": "body",
+          "text": "古米",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            455,
+            780,
+            505,
+            850
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c020",
+          "layer": "body",
+          "text": "○血乎留流",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            380,
+            405,
+            440,
+            620
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c021",
+          "layer": "body",
+          "text": "根武乃木",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            300,
+            360,
+            355,
+            530
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "ink-tick",
+              "form": "短斜墨點",
+              "position": "根字左上，約(282-298,365-380)",
+              "certainty": "low",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p011-c022",
+          "layer": "body",
+          "text": "古米",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            300,
+            780,
+            355,
+            850
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p12",
+      "label": "館方影像 12",
+      "image_sha256": "e6ff5256d0ebeae2d204d5e8f8a43fab1650d27c060262122624049487bc7ed3",
+      "state": "reviewed",
+      "note": "這一幅是攤開的兩個半葉，右側有現代色卡。閱讀方向由右往左，左右半葉各八欄，共十六欄。每欄分上、下兩段書寫：上段條目在 y≈360–720 頂格起寫，紅圈條目在 y≈400 起寫；下段條目在 y≈775–1030。朱色小圈共五個：右半葉第1、3、5欄各一個，左半葉第1、5欄各一個。小圈已作為「○」錄入該欄，不另列 marks。「乎」「仁」兩個小字寫在欄內字間偏右，已依位置錄入正文。左半葉第6欄（x≈485）在「利」與「乃」之間的空白處右側有細字旁註「又ヒルモ艸」，左側另有一個細字「欤」，兩者都列為 note。「加波美止利」與「乃良恵」位於同一欄，中間隔有細註，無法斷定是一條名目還是上、下兩段各一條，所以合為一個 unit 並在 reason 註明。左半葉近中縫上方有墨書葉碼「九」。沒有看到墨印或題簽。兩個半葉中部都有背面文字透墨，左半葉左側和右半葉右上也有，透墨不錄。左、右半葉左上角（約 290,375 及 1675,375）各有一小點墨，未見字形，判為墨點或污痕，不錄。上緣（約 845,150 及 1110,150）、下緣中縫兩側（約 940,1170 及 1020,1170）有蟲蝕和破損；左半葉約 710–750,970–1010 及右半葉約 1200–1240,960–1030 的弧形裂痕都不是文字。全幅範圍、各欄欄頭欄尾和細字都已查過，沒有未讀的區域。條目都是名目，沒有具體高危操作。",
+      "columns": [
+        {
+          "id": "p012-c001",
+          "layer": "body",
+          "text": "○左佐礼多留",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1620,
+            395,
+            1680,
+            675
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c002",
+          "layer": "body",
+          "text": "綿乃実",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1545,
+            360,
+            1595,
+            500
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c003",
+          "layer": "body",
+          "text": "○同",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1470,
+            405,
+            1525,
+            500
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c004",
+          "layer": "body",
+          "text": "加麻岐利武志",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1395,
+            360,
+            1450,
+            630
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c005",
+          "layer": "body",
+          "text": "○須知乎和多留",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1315,
+            400,
+            1370,
+            720
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c006",
+          "layer": "body",
+          "text": "加近",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "近",
+                "迩",
+                "延"
+              ],
+              "reason": "辶旁內的部件草化，斤、尓、延三形都不能排除"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1240,
+            360,
+            1295,
+            440
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c007",
+          "layer": "body",
+          "text": "邪广茂ゝ乃皮",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "广",
+                "麻"
+              ],
+              "reason": "原形是广，疑為麻的略體"
+            },
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "茂",
+                "蔑"
+              ],
+              "reason": "下半為戊形，但草寫筆畫不完全"
+            },
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "ゝ",
+                "々",
+                "ミ"
+              ],
+              "reason": "兩點形的疊字記號，具體符號形態不確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1235,
+            775,
+            1300,
+            1015
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c008",
+          "layer": "body",
+          "text": "鹿乃角",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1165,
+            360,
+            1220,
+            500
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c009",
+          "layer": "body",
+          "text": "小武木乃粉",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "粉",
+                "粖",
+                "粆"
+              ],
+              "reason": "右旁草化，分、末、少形難以確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1165,
+            780,
+            1220,
+            990
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c010",
+          "layer": "body",
+          "text": "加麻乃花",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1095,
+            360,
+            1150,
+            540
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c011",
+          "layer": "body",
+          "text": "於志呂伊",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1090,
+            780,
+            1145,
+            950
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c012",
+          "layer": "paratext",
+          "text": "九",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            893,
+            225,
+            940,
+            265
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p012-c013",
+          "layer": "body",
+          "text": "○保祢乎津久",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "祢",
+                "袮"
+              ],
+              "reason": "偏旁是示還是衣，點畫不足以判斷"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            835,
+            400,
+            890,
+            680
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c014",
+          "layer": "body",
+          "text": "矢乃根乎奴久",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            835,
+            785,
+            890,
+            1030
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c015",
+          "layer": "body",
+          "text": "邪广毛ゝ乃皮",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "广",
+                "麻"
+              ],
+              "reason": "原形是广，疑為麻的略體"
+            },
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "ゝ",
+                "々",
+                "ミ"
+              ],
+              "reason": "兩點形的疊字記號，具體符號形態不確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            755,
+            360,
+            810,
+            635
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c016",
+          "layer": "body",
+          "text": "加羅須宇利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            755,
+            780,
+            805,
+            1000
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c017",
+          "layer": "body",
+          "text": "世麻世利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            680,
+            360,
+            730,
+            550
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c018",
+          "layer": "body",
+          "text": "柚乃実",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            675,
+            775,
+            730,
+            910
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c019",
+          "layer": "body",
+          "text": "栗",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "栗",
+                "粟"
+              ],
+              "reason": "下半是木形還是米形，點畫不明"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            610,
+            365,
+            660,
+            420
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c020",
+          "layer": "body",
+          "text": "不奈",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            610,
+            785,
+            660,
+            865
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c021",
+          "layer": "body",
+          "text": "○久比毛乃仁破礼多留",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            530,
+            400,
+            590,
+            860
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c022",
+          "layer": "body",
+          "text": "加波美止利乃良恵",
+          "uncertainties": [
+            {
+              "offset": 7,
+              "length": 1,
+              "candidates": [
+                "恵",
+                "悪"
+              ],
+              "reason": "上半部筆畫略淡"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            455,
+            360,
+            510,
+            900
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c023",
+          "layer": "note",
+          "text": "又ヒルモ艸",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 3,
+              "candidates": [
+                "ヒルモ",
+                "ミル毛",
+                "ヒ几毛"
+              ],
+              "reason": "細字筆畫很細，片假名的形態不完全確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            478,
+            605,
+            515,
+            755
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p012-c024",
+          "layer": "note",
+          "text": "欤",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "欤",
+                "歟",
+                "欲",
+                "秋"
+              ],
+              "reason": "細字草寫，左旁不清"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            445,
+            605,
+            478,
+            650
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p012-c025",
+          "layer": "body",
+          "text": "美久利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            380,
+            360,
+            435,
+            505
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c026",
+          "layer": "body",
+          "text": "太知波奈",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            385,
+            780,
+            440,
+            955
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c027",
+          "layer": "body",
+          "text": "波志加氏",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "氏",
+                "民"
+              ],
+              "reason": "上部筆畫輕淡"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            300,
+            360,
+            355,
+            540
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p13",
+      "label": "館方影像 13",
+      "image_sha256": "61ba05e4f72ea1db6406a65c864a0fbc44539bf6870f78d4ae8924d9e84c1c8f",
+      "state": "reviewed",
+      "note": "全幅為灰底上的一個對開，右側有現代色卡（無字，不錄）。正文直書，由右至左讀。右半葉8欄：①波良和多尓血伊利多留（良和多尓字較小）②白馬乃屎 ③同久波良尓伊留（久、尓較小）④黒根古乃焼多流 ⑤毛乃久留比 ⑥汕介良，下段另有阿麻比良之木 ⑦太知波奈，下段另有阿屋目乃根 ⑧毛乃波須礼。左半葉8欄：①邪麻世利，下段另有汕介良 ②岐和多 ③諸乃痛伊恵 ④久波伊古，波與伊之間欄中有小字「薬カ」，伊古左右兩側有雙行小註「按ニ加ノ字／闕」，下段另有宇岐久差 ⑤人乳 ⑥屎 ⑦蟬乃由波利，下段另有於保志 ⑧佐古万免。有朱圈6個，分別在右①③⑤⑧及左③⑥欄頭；朱圈是另筆加上的獨立標記，不入text，改登在marks。沒有見到墨印、題簽或柱題。透墨：右葉約x1100–1580、左葉約x400–800的欄間，有背面反向的淡墨字，不錄。近書口上方約(1015–1050,230–265)有淡灰色記號，像之、乙或九，未能判定是鉛筆記號還是透墨，另立一個unit並標unresolved。墨污和小點：右①欄頂上方約(1675–1685,370–380)有一墨點；左②和字左側約(765,460)有細小墨點；約(430,1100)、(690,1070)各有一小點。這些都不是字，不錄。非墨部分：上方(840–890,140–185)、(1075–1135,140–185)、中央(905–1060,535–580)、下方(920–1035,1110–1200)的訂線和紙捻痕；(705–745,960–1030)、(1195–1235,965–1030)的摺痕；(280–290,1050–1070)、(1680–1690,1060–1075)的小孔。全幅已經看完，沒有未讀區域。",
+      "columns": [
+        {
+          "id": "p013-c001",
+          "layer": "body",
+          "text": "波良和多尓血伊利多留",
+          "uncertainties": [
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "留",
+                "畱",
+                "畄"
+              ],
+              "reason": "手寫上部近𠂎刀形，異體寫法不易斷定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1620,
+            455,
+            1690,
+            910
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭上方，朱筆，約(1625–1665,410–445)",
+              "certainty": "certain",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p013-c002",
+          "layer": "body",
+          "text": "白馬乃屎",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1535,
+            370,
+            1605,
+            550
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c003",
+          "layer": "body",
+          "text": "同久波良尓伊留",
+          "uncertainties": [
+            {
+              "offset": 6,
+              "length": 1,
+              "candidates": [
+                "留",
+                "畱",
+                "畄"
+              ],
+              "reason": "手寫上部近𠂎刀形，異體寫法不易斷定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1465,
+            455,
+            1530,
+            765
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭上方，朱筆，約(1480–1520,415–450)",
+              "certainty": "certain",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p013-c004",
+          "layer": "body",
+          "text": "黒根古乃焼多流",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "焼",
+                "燒"
+              ],
+              "reason": "手寫略體，正字與異體難分"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1385,
+            365,
+            1450,
+            675
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c005",
+          "layer": "body",
+          "text": "毛乃久留比",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "留",
+                "畱"
+              ],
+              "reason": "上部作𠂎刀形"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1320,
+            480,
+            1385,
+            670
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭上方，朱筆，約(1330–1370,445–480)",
+              "certainty": "certain",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p013-c006",
+          "layer": "body",
+          "text": "汕介良",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "汕",
+                "江",
+                "弘"
+              ],
+              "reason": "氵旁右作山形，草寫可能是江的異寫"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1240,
+            365,
+            1295,
+            500
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c007",
+          "layer": "body",
+          "text": "阿麻比良之木",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "之",
+                "ゝ",
+                "〻"
+              ],
+              "reason": "小字偏右，筆畫簡略，難斷是之字還是疊字符"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1240,
+            780,
+            1295,
+            1025
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c008",
+          "layer": "body",
+          "text": "太知波奈",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1165,
+            365,
+            1225,
+            545
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c009",
+          "layer": "body",
+          "text": "阿屋目乃根",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1160,
+            780,
+            1220,
+            985
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c010",
+          "layer": "body",
+          "text": "毛乃波須礼",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1095,
+            470,
+            1165,
+            690
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭上方，朱筆，約(1100–1140,420–460)",
+              "certainty": "certain",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p013-c011",
+          "layer": "modern-mark",
+          "text": "□",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "之",
+                "乙",
+                "九",
+                "七"
+              ],
+              "reason": "筆跡淡灰，形態介於數種字形之間"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": 1,
+              "cause": "淡灰記號，性質未明",
+              "reason": "不能判定是後加記號還是背面透墨"
+            }
+          ],
+          "bbox": [
+            1015,
+            230,
+            1050,
+            265
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p013-c012",
+          "layer": "body",
+          "text": "邪麻世利",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "邪",
+                "耶"
+              ],
+              "reason": "左旁介於牙、耳之間"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            830,
+            365,
+            885,
+            530
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c013",
+          "layer": "body",
+          "text": "汕介良",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "汕",
+                "江",
+                "弘"
+              ],
+              "reason": "氵旁右作山形，草寫難斷"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            835,
+            775,
+            885,
+            900
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c014",
+          "layer": "body",
+          "text": "岐和多",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            755,
+            395,
+            805,
+            505
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c015",
+          "layer": "body",
+          "text": "諸乃痛伊恵",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "諸",
+                "齒",
+                "諳"
+              ],
+              "reason": "左旁與右部草寫，難以清楚區分"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            685,
+            455,
+            740,
+            695
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭上方，朱筆，約(690–730,415–455)",
+              "certainty": "certain",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p013-c016",
+          "layer": "body",
+          "text": "久波伊古",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            595,
+            365,
+            665,
+            665
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c017",
+          "layer": "note",
+          "text": "薬カ",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "薬",
+                "葉",
+                "菜"
+              ],
+              "reason": "小字下部筆畫簡略"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            615,
+            510,
+            660,
+            555
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p013-c018",
+          "layer": "note",
+          "text": "按ニ加ノ字闕",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "ニ",
+                "二"
+              ],
+              "reason": "片假名ニ與漢數字二難分"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            595,
+            595,
+            665,
+            760
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p013-c019",
+          "layer": "body",
+          "text": "宇岐久差",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            605,
+            795,
+            660,
+            940
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c020",
+          "layer": "body",
+          "text": "人乳",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            535,
+            365,
+            585,
+            465
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c021",
+          "layer": "body",
+          "text": "屎",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            450,
+            455,
+            505,
+            510
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭上方，朱筆，約(455–500,405–445)",
+              "certainty": "certain",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p013-c022",
+          "layer": "body",
+          "text": "蟬乃由波利",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "蟬",
+                "蝉"
+              ],
+              "reason": "右旁略寫"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            375,
+            365,
+            425,
+            580
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c023",
+          "layer": "body",
+          "text": "於保志",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "於",
+                "奈",
+                "柰"
+              ],
+              "reason": "草寫上部近大或木形，左右結構難以確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            380,
+            775,
+            430,
+            900
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c024",
+          "layer": "body",
+          "text": "佐古万免",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            300,
+            365,
+            350,
+            540
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p14",
+      "label": "館方影像 14",
+      "image_sha256": "e38c6fa1d7d2d65ceeb76c6e019be2d880fe45275d0ab453696af7f2f1aed711",
+      "state": "reviewed",
+      "note": "全幅是一張灰色底上的左右兩面對開，右側外緣有現代拍攝用色卡，色卡沒有文字。右半面在 x≈980–1720，有 8 個正文欄。上段的欄頭約在 y≈365，下段的欄頭約在 y≈775。下段有 4 項，分別在第2欄（松保止）、第5欄（美久利）、第6欄（宇古木）、第8欄（田尓志）。左半面在 x≈250–980，也有 8 個正文欄。下段有 4 項，分別在第3欄（加羅須宇利）、第4欄（奈須乃花）、第5欄（加比古）、第8欄（佐古比免）。左半面第5欄「伊加一」下面有單行小字細註「海螵蛸」。毒氣欄中的「尓」寫得較小，但它在本行內，所以併入正文。朱色圓圈共5處，分別在津加倍、宇曽波禮、波良波禮、毒氣尓阿多流、麻耶古的欄頭。這些圓圈是朱墨另加的獨立記號，所以從 text 移出，改記在 marks。沒有見到圖旁題字、柱題、題簽或墨印。兩面各欄之間有淡淡的反向透墨，主要在右面 x≈1180–1340、y≈380–1000 和左面 x≈700–880、y≈380–1000。這些是背葉透過來的字，不錄。非墨跡的部分：版心上方 x≈840–900、1070–1130、y≈140–180 有釘線和紙纖維；版心中段 y≈540–570 也有；下緣 x≈930–1040、y≈1110–1190 有紙損。另有一些污點和小點，位置約在 (350,170)、(285,145)、(495,935)、(430,1095)、(830,1100)、(1610,170)，左下角 x≈280–305、y≈990–1060 有破損。全幅所有區域都已看過，沒有未讀的部分，也沒有高危操作內容。",
+      "columns": [
+        {
+          "id": "p014-c001",
+          "layer": "body",
+          "text": "津加倍",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1625,
+            400,
+            1680,
+            585
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭字上",
+              "certainty": "high",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p014-c002",
+          "layer": "body",
+          "text": "弘仆良",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "弘",
+                "汕"
+              ],
+              "reason": "左旁像弓，也可能是氵；右旁像厶，也可能是山。行草筆勢不明，兩軌讀法不同。"
+            },
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "仆",
+                "介"
+              ],
+              "reason": "左邊有像亻的豎筆，右邊像卜。看不出是 介 的草寫，還是另有一筆。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1545,
+            365,
+            1600,
+            500
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c003",
+          "layer": "body",
+          "text": "松保止",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1535,
+            775,
+            1590,
+            900
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c004",
+          "layer": "body",
+          "text": "美久利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1465,
+            365,
+            1515,
+            495
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c005",
+          "layer": "body",
+          "text": "宇曽波禮",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "曽",
+                "曾"
+              ],
+              "reason": "頂部兩點看不出是作ソ還是作八，兩種異體都可能。兩軌同作曽，可能是共同誤讀。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1390,
+            405,
+            1445,
+            635
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭字上",
+              "certainty": "high",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p014-c006",
+          "layer": "body",
+          "text": "根奈志加津良",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1310,
+            365,
+            1375,
+            635
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c007",
+          "layer": "body",
+          "text": "美久利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1310,
+            775,
+            1365,
+            900
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c008",
+          "layer": "body",
+          "text": "也麻世里",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1240,
+            365,
+            1295,
+            545
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c009",
+          "layer": "body",
+          "text": "宇古木",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1240,
+            775,
+            1295,
+            905
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c010",
+          "layer": "body",
+          "text": "波良波禮",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1160,
+            400,
+            1220,
+            635
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭字上",
+              "certainty": "high",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p014-c011",
+          "layer": "body",
+          "text": "加波津",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1085,
+            365,
+            1140,
+            505
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c012",
+          "layer": "body",
+          "text": "田尓志",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1085,
+            775,
+            1135,
+            900
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c013",
+          "layer": "body",
+          "text": "邪麻世利",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "邪",
+                "耶"
+              ],
+              "reason": "左旁的筆畫介於牙和耳之間。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            825,
+            365,
+            880,
+            535
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c014",
+          "layer": "body",
+          "text": "毒氣尓阿多流",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "氣",
+                "気"
+              ],
+              "reason": "气 裡面的部件草寫簡略，看不出是米還是㐅。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            760,
+            400,
+            810,
+            715
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭字上",
+              "certainty": "high",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p014-c015",
+          "layer": "body",
+          "text": "久須乃根",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "須",
+                "湏"
+              ],
+              "reason": "左旁草寫，像彡也像氵，可能是異體湏。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            675,
+            365,
+            730,
+            550
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c016",
+          "layer": "body",
+          "text": "加羅須宇利",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "須",
+                "湏"
+              ],
+              "reason": "左旁草寫，看不出是彡還是氵。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            675,
+            775,
+            730,
+            995
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c017",
+          "layer": "body",
+          "text": "佐久良花",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            595,
+            365,
+            655,
+            545
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c018",
+          "layer": "body",
+          "text": "奈須乃花",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "須",
+                "湏"
+              ],
+              "reason": "左旁草寫，看不出是彡還是氵。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            600,
+            775,
+            655,
+            945
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c019",
+          "layer": "body",
+          "text": "伊加一",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "一",
+                "ー"
+              ],
+              "reason": "只有一道單獨的橫畫，可能是字，也可能是連接符。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            525,
+            365,
+            585,
+            500
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c020",
+          "layer": "note",
+          "text": "海螵蛸",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "螵",
+                "螺"
+              ],
+              "reason": "小字的右旁筆畫細密，票和累不易分辨。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            545,
+            500,
+            585,
+            615
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p014-c021",
+          "layer": "body",
+          "text": "加比古",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            530,
+            775,
+            580,
+            900
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c022",
+          "layer": "body",
+          "text": "津婆乃屎",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "婆",
+                "波"
+              ],
+              "reason": "下部的女形可見，但筆畫連寫，有一軌懷疑是波。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            450,
+            365,
+            505,
+            550
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c023",
+          "layer": "body",
+          "text": "麻耶古",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "耶",
+                "邪"
+              ],
+              "reason": "左旁較近耳，但草寫時牙和耳不易分辨。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            370,
+            400,
+            425,
+            585
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭字上",
+              "certainty": "high",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p014-c024",
+          "layer": "body",
+          "text": "伊志",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            300,
+            365,
+            350,
+            425
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c025",
+          "layer": "body",
+          "text": "佐古比免",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            295,
+            775,
+            355,
+            950
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p15",
+      "label": "館方影像 15",
+      "image_sha256": "83c3af5d8057a24e0399b58f576e5007056a396fce0877fe579be4ea9bf83955",
+      "state": "reviewed",
+      "note": "全幅是一個對開，含左右兩個半葉。右緣 x≈1835–1955、y≈310–1010 有一條現代色票，不屬書頁，不錄。右半葉（x≈985–1720）有8欄，欄序由右到左；上段字頭約在 y≈385–455，第2、7、8欄另有下段詞條（y≈780–1090）。第2欄樟字下有細字ナルヘシ，其下接小字「予按ニ葛根」。左半葉（x≈255–980）也有8欄，第2、5、7欄有下段詞條；第7欄下段保志之下另有小字細註「保ノ上ニ於字アルヘシ」。朱圈○共7處，位置是右半葉第1、4、6欄欄頭，以及左半葉第1、4、6、8欄欄頭。各朱圈都已移到 marks，不放入 text。兩個半葉都有反面透墨：右半葉以 x≈1210–1460、y≈360–1000 為主，右緣 x≈1640–1690 也有淡影；左半葉以 x≈300–720、y≈360–950 為主，例如恵字下方 y≈600–620 的淡筆。這些都比正文淡而且反向，判定為透墨，不錄。蟲損和裂口見於天頭（x≈280–360、830–900、1070–1140、1600–1620）、左下（x≈280–320、y≈990–1080）、右下（x≈1640–1680、y≈990–1080）和左半葉下段（x≈850、y≈840–930；x≈715、y≈970–1000；x≈590、y≈850）。右上角 x≈1690、y≈155 有一個小墨點。這些位置都在空白處，沒有遮蓋文字。中縫 x≈985 有訂線。全幅沒有墨印、題簽、版心題、刻工名或丁數。沒有未讀區域。",
+      "columns": [
+        {
+          "id": "p015-c001",
+          "layer": "body",
+          "text": "奈津邪麻比",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "邪",
+                "耶",
+                "那"
+              ],
+              "reason": "草寫，牙旁與阝的連筆不能完全確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1610,
+            450,
+            1682,
+            692
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "圈點",
+              "form": "朱筆圓圈○",
+              "position": "欄頭奈字上方",
+              "certainty": "high",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p015-c002",
+          "layer": "body",
+          "text": "久湏乃木楠樟",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1538,
+            385,
+            1602,
+            645
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c003",
+          "layer": "note",
+          "text": "ナルヘシ",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1568,
+            632,
+            1602,
+            692
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p015-c004",
+          "layer": "note",
+          "text": "予按ニ葛根",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "予",
+                "子",
+                "矛"
+              ],
+              "reason": "小字，首筆簡略"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1558,
+            692,
+            1602,
+            832
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p015-c005",
+          "layer": "body",
+          "text": "波志加美",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "志",
+                "忘"
+              ],
+              "reason": "草寫，下部連筆近似忘"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1526,
+            785,
+            1592,
+            1090
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c006",
+          "layer": "body",
+          "text": "乎介良",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "乎",
+                "汕",
+                "於",
+                "弘"
+              ],
+              "reason": "字形像氵加山，識讀不能定"
+            },
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "介",
+                "仒"
+              ],
+              "reason": "首筆像人旁，草寫"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1460,
+            385,
+            1522,
+            502
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c007",
+          "layer": "body",
+          "text": "多麻久岐",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1390,
+            410,
+            1452,
+            652
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "圈點",
+              "form": "朱筆圓圈○",
+              "position": "欄頭多字上方",
+              "certainty": "high",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p015-c008",
+          "layer": "body",
+          "text": "湏美禮艸",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1312,
+            385,
+            1376,
+            562
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c009",
+          "layer": "body",
+          "text": "波禮",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1238,
+            455,
+            1292,
+            562
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "圈點",
+              "form": "朱筆圓圈○",
+              "position": "欄頭波字上方",
+              "certainty": "high",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p015-c010",
+          "layer": "body",
+          "text": "阿加尓志",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "尓",
+                "介",
+                "奈"
+              ],
+              "reason": "草書簡筆"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1158,
+            385,
+            1218,
+            548
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c011",
+          "layer": "body",
+          "text": "多計",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1156,
+            785,
+            1212,
+            882
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c012",
+          "layer": "body",
+          "text": "婦志加祢",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "祢",
+                "称"
+              ],
+              "reason": "左旁是示還是禾難以分辨"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1088,
+            385,
+            1152,
+            552
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c013",
+          "layer": "body",
+          "text": "由布加保",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1086,
+            785,
+            1144,
+            950
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c014",
+          "layer": "body",
+          "text": "加佐",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "佐",
+                "作"
+              ],
+              "reason": "右旁草寫，不能完全確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            838,
+            410,
+            892,
+            538
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "圈點",
+              "form": "朱筆圓圈○",
+              "position": "欄頭加字上方",
+              "certainty": "high",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p015-c015",
+          "layer": "body",
+          "text": "久知多流奈波",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            758,
+            385,
+            820,
+            662
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c016",
+          "layer": "body",
+          "text": "波良也",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            766,
+            785,
+            820,
+            892
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 3,
+              "kind": "勾線",
+              "form": "ㄥ形墨線，圍住良也右側和下方",
+              "position": "良也右側至也字下方，x≈780–815、y≈845–888",
+              "certainty": "medium",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p015-c017",
+          "layer": "body",
+          "text": "乎介良",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "乎",
+                "汕",
+                "於",
+                "弘"
+              ],
+              "reason": "同右半葉第3欄，字形像氵加山"
+            },
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "介",
+                "仒"
+              ],
+              "reason": "草寫"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            686,
+            385,
+            744,
+            502
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c018",
+          "layer": "body",
+          "text": "心ヲ津久流",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "ヲ",
+                "テ",
+                "子",
+                "予",
+                "乎"
+              ],
+              "reason": "小字形體簡略，回圖仍不能確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            606,
+            410,
+            670,
+            682
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "圈點",
+              "form": "朱筆圓圈○",
+              "position": "欄頭心字上方",
+              "certainty": "high",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p015-c019",
+          "layer": "body",
+          "text": "夜麻世利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            530,
+            385,
+            594,
+            582
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c020",
+          "layer": "body",
+          "text": "久湏乃粉",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "粉",
+                "物"
+              ],
+              "reason": "左旁不清"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            530,
+            780,
+            594,
+            952
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c021",
+          "layer": "body",
+          "text": "叉乃後",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "叉",
+                "双",
+                "刄",
+                "又"
+              ],
+              "reason": "內點和右撇不能確認"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            453,
+            405,
+            514,
+            592
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "圈點",
+              "form": "朱筆圓圈○",
+              "position": "欄頭首字上方",
+              "certainty": "high",
+              "display": "○"
+            }
+          ]
+        },
+        {
+          "id": "p015-c022",
+          "layer": "body",
+          "text": "波ゝ於保恵",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "ゝ",
+                "〻",
+                "广"
+              ],
+              "reason": "小形符號，像疊字符，也像广"
+            },
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "恵",
+                "惠",
+                "患"
+              ],
+              "reason": "草寫，下部連筆"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            376,
+            385,
+            444,
+            622
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c023",
+          "layer": "body",
+          "text": "保志",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            380,
+            780,
+            434,
+            868
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c024",
+          "layer": "note",
+          "text": "保ノ上ニ於字アルヘシ",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "於",
+                "扵"
+              ],
+              "reason": "小字的異體寫法"
+            },
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "字",
+                "享"
+              ],
+              "reason": "小字草寫"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            400,
+            878,
+            454,
+            1152
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p015-c025",
+          "layer": "body",
+          "text": "仝",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            298,
+            405,
+            352,
+            502
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "圈點",
+              "form": "朱筆圓圈○",
+              "position": "欄頭仝字上方",
+              "certainty": "high",
+              "display": "○"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p16",
+      "label": "館方影像 16",
+      "image_sha256": "f0c2d884db1f9a4ba18606c5d853f0f4cf7c0083698aec0c5e8fab14bde96409",
+      "state": "reviewed",
+      "note": "全幅是一個對開，左右兩個半葉。右側的色票是現代拍攝用品，不屬於本書。右半葉約 x≈985–1720，左半葉約 x≈250–980。兩個半葉都是直行，由右往左讀，各有8欄。每欄分上下兩段：上段約 y≈370–720，下段約 y≈770–950。右半葉上段8欄；第7欄（冊彼家）從 y≈530 才開始寫，比其他欄低。右半葉下段有4項，在第1、2、5、6欄下方。左半葉上段8欄，下段有4項，在第1、4、5欄下方，即秋津虫、加保利木、須美〻；第4欄上段為世麻茂〻乃皮。左半葉第2欄的津字右下側有小字「武」，列為 note。朱筆○共有五個：右半葉在第4、8欄頭，左半葉在第3、6、8欄頭，都已錄入 text。排列方式為每欄先錄上段，再錄同欄下段。透墨與正文分開處理，不錄字。右半葉的透墨在 x≈1300–1450、y≈380–650，x≈1100–1400、y≈770–940（其中 x≈1370 一帶淺灰，有「久須乃…」的字形），以及 x≈1500–1560、y≈950–1150 的反向細字。左半葉的透墨在 x≈320–530、y≈360–900，以及 x≈680–790、y≈770–900。全幅沒有墨污遮蓋文字。損傷方面：左右半葉上緣都有蟲蛀和缺損（x≈280–360、y≈140–190 的黑色是蛀孔透出的底色，x≈840–920 及 x≈1040–1130、y≈145–185）；下緣左角 x≈270–320、y≈990–1080，右角 x≈1640–1690、y≈990–1080 也有損傷；x≈850、y≈840–930 的蛀痕貼近秋津虫的末字；x≈1105、y≈840–930 有縱向裂痕，在空白處。另見 x≈625、y≈745–760，x≈715、y≈970–1000，x≈1245、y≈970–1000 三處細斜線，判斷為紙纖維或刮痕，不是圈點。全幅沒有墨印、題簽、版心題、刻工名或葉碼。全部區域已讀；尚未確定的字列在 uncertainties。",
+      "columns": [
+        {
+          "id": "p016-c001",
+          "layer": "body",
+          "text": "弘介良",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "弘",
+                "乎"
+              ],
+              "reason": "字形左邊像弓，右邊像厶，看起來近似弘；但按萬葉假名的用字習慣也可能是乎，無法定案。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1610,
+            395,
+            1670,
+            500
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c002",
+          "layer": "body",
+          "text": "久須乃根",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1615,
+            780,
+            1670,
+            950
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c003",
+          "layer": "body",
+          "text": "阿麻比良〻支",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1530,
+            400,
+            1600,
+            640
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c004",
+          "layer": "body",
+          "text": "止利阿之",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "阿",
+                "尓",
+                "於"
+              ],
+              "reason": "第三字左邊有近似阝的偏旁，右邊有可字形，近似阿的草體；但也可能是尓或於的草體。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1520,
+            780,
+            1585,
+            950
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c005",
+          "layer": "body",
+          "text": "加保與",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1460,
+            400,
+            1515,
+            500
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c006",
+          "layer": "body",
+          "text": "○久知伊多武",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1390,
+            410,
+            1450,
+            685
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c007",
+          "layer": "body",
+          "text": "麻津乃木根葉",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1305,
+            395,
+            1370,
+            640
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c008",
+          "layer": "body",
+          "text": "志保",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1305,
+            790,
+            1360,
+            860
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c009",
+          "layer": "body",
+          "text": "於迩婦之",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "迩",
+                "迹",
+                "延"
+              ],
+              "reason": "左下的辶旁可以確認，但上方部件是草寫，不能確定是哪一字。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1235,
+            370,
+            1300,
+            545
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c010",
+          "layer": "body",
+          "text": "佐久呂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1230,
+            780,
+            1285,
+            900
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c011",
+          "layer": "body",
+          "text": "冊彼家",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "冊",
+                "丹",
+                "井"
+              ],
+              "reason": "首字框內的直畫比丹字多，形狀近似冊，但不能排除丹的草寫。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1160,
+            530,
+            1220,
+            620
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c012",
+          "layer": "body",
+          "text": "○乃牟止",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1090,
+            410,
+            1145,
+            580
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c013",
+          "layer": "body",
+          "text": "志止止止利",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 2,
+              "candidates": [
+                "止止",
+                "〻止",
+                "止〻"
+              ],
+              "reason": "中間連續幾個止形字大小相近，看不出其中是否有疊字符。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            840,
+            365,
+            890,
+            580
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c014",
+          "layer": "body",
+          "text": "秋津虫",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "虫",
+                "蟲"
+              ],
+              "reason": "末字下半與 x≈850、y≈840–930 的蛀痕相接，筆畫有一部分缺損。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            840,
+            770,
+            890,
+            940
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c015",
+          "layer": "body",
+          "text": "志呂幾加佐津利",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "幾",
+                "饑"
+              ],
+              "reason": "第三字左邊有多出的筆畫，形狀近似食旁，可能是饑。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            760,
+            380,
+            830,
+            680
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c016",
+          "layer": "note",
+          "text": "武",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            812,
+            615,
+            842,
+            652
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p016-c017",
+          "layer": "body",
+          "text": "○波禮須伊多武",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            690,
+            405,
+            750,
+            720
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c018",
+          "layer": "body",
+          "text": "世麻茂〻乃皮",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "茂",
+                "茷"
+              ],
+              "reason": "艹頭下的部件是草寫。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            610,
+            380,
+            670,
+            625
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c019",
+          "layer": "body",
+          "text": "加保利木",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            615,
+            775,
+            670,
+            945
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c020",
+          "layer": "body",
+          "text": "茂知古米",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "茂",
+                "茷"
+              ],
+              "reason": "艹頭下的部件是草寫，寫法與左半葉第4欄的茂字相同。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            530,
+            375,
+            600,
+            535
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c021",
+          "layer": "body",
+          "text": "須美〻",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "〻",
+                "（美字末筆）"
+              ],
+              "reason": "美字右下另有一短斜筆，可能是疊字符，也可能是美字末筆拉長。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            545,
+            775,
+            600,
+            875
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c022",
+          "layer": "body",
+          "text": "○波奈血",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            465,
+            410,
+            520,
+            580
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c023",
+          "layer": "body",
+          "text": "久知奈志",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            390,
+            370,
+            440,
+            540
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c024",
+          "layer": "body",
+          "text": "○宇津気多流",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "宇",
+                "字"
+              ],
+              "reason": "宀下的部件末端不清楚。"
+            },
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "気",
+                "氣",
+                "气"
+              ],
+              "reason": "字內有交叉的短筆，形狀近似気，但繁簡寫法不能確定。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            315,
+            400,
+            370,
+            680
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p17",
+      "label": "館方影像 17",
+      "image_sha256": "3c3d6305052af945bdf3b74319427d6c6bc2613e03401e5c48711e2e3297681c",
+      "state": "reviewed",
+      "note": "這一幅是一開兩面。右半面約 x985–1725，左半面約 x245–980，中縫約 x980。圖右的色卡約 x1835–1955，不是原件。每半面各有上下兩段：右半面上段由右至左8欄，下段4欄（在 x1615–1670、x1385–1440、x1240–1295、x1165–1220）；左半面上段8欄，下段3欄（在 x760–815、x690–740、x455–515）。本錄依右半面上段、右半面下段、左半面上段、左半面下段的順序，各段由右至左。上下段是分讀還是連讀，圖上不能確定。全幅共23項正文，沒有細註、墨印、題簽或圖旁題字。朱圈有5個，分別在志利乃也广比、加志良、胸乃伊多美、波良、古志的欄頭，已登記在各欄 marks。保寶乃加波的寶字右下有一個小墨點，約(1288–1298,448–460)，已登記為不確定標記。兩面中下部都有反面透墨：右半面約 x1060–1530,y380–1010，左半面約 x300–800,y560–1230。透墨淡而反向，不是本面文字，未錄。蟲損及缺口見於：左上約(270–365,130–210)，因襯底發黑而呈黑線；上緣約 x850–945、x1015–1135；中縫兩側約 x845–870,y800–935 及 x1100–1120,y800–935；左下約(275–320,985–1070)；右緣約(1600–1630,150–205)及(1630–1680,1025–1080)。另有細小墨污約(1520–1530,1095–1110)及(425–435,1085–1100)，不成字。全幅已遍看，沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p017-c001",
+          "layer": "body",
+          "text": "於牟奈州",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1612,
+            358,
+            1672,
+            555
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c002",
+          "layer": "body",
+          "text": "於保志",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1532,
+            358,
+            1590,
+            492
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c003",
+          "layer": "body",
+          "text": "志利乃也广比",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "广",
+                "麻"
+              ],
+              "reason": "只見广形略筆，可能是麻的省寫，圖上不能定。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1462,
+            382,
+            1520,
+            715
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭志字上方",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p017-c004",
+          "layer": "body",
+          "text": "伊加",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1380,
+            360,
+            1438,
+            448
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c005",
+          "layer": "body",
+          "text": "加志良",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1305,
+            402,
+            1360,
+            592
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭加字上方",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p017-c006",
+          "layer": "body",
+          "text": "保寶乃加波",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1235,
+            355,
+            1300,
+            585
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 2,
+              "kind": "墨點",
+              "form": "丶",
+              "position": "寶字右下，約(1288–1298,448–460)",
+              "certainty": "uncertain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p017-c007",
+          "layer": "body",
+          "text": "阿麻比良〻岐",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "〻",
+                "ゝ"
+              ],
+              "reason": "筆形作こ，踊字種類用通行字形表示並不確定。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1160,
+            358,
+            1222,
+            615
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c008",
+          "layer": "body",
+          "text": "阿麻於保惠",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1085,
+            360,
+            1142,
+            580
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c009",
+          "layer": "body",
+          "text": "阿麻比良〻支",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "〻",
+                "ゝ"
+              ],
+              "reason": "筆形作こ，踊字種類不確定。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1612,
+            775,
+            1675,
+            1040
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c010",
+          "layer": "body",
+          "text": "松保土",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "土",
+                "圡"
+              ],
+              "reason": "重墨中右側點不能確定是筆畫還是墨滴。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1380,
+            775,
+            1442,
+            895
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c011",
+          "layer": "body",
+          "text": "波志加美",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1240,
+            775,
+            1295,
+            952
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c012",
+          "layer": "body",
+          "text": "加保與",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1165,
+            775,
+            1220,
+            902
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c013",
+          "layer": "body",
+          "text": "胸乃伊多美",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            840,
+            390,
+            897,
+            685
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭胸字上方",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p017-c014",
+          "layer": "body",
+          "text": "久知那之",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            765,
+            370,
+            825,
+            542
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c015",
+          "layer": "body",
+          "text": "松保止",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            690,
+            368,
+            745,
+            490
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c016",
+          "layer": "body",
+          "text": "波志加美",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            615,
+            368,
+            675,
+            545
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c017",
+          "layer": "body",
+          "text": "波良",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            540,
+            405,
+            595,
+            555
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭波字上方",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p017-c018",
+          "layer": "body",
+          "text": "久知奈之",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            462,
+            368,
+            520,
+            545
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c019",
+          "layer": "body",
+          "text": "加保利木",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            385,
+            360,
+            445,
+            540
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c020",
+          "layer": "body",
+          "text": "古志",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            305,
+            400,
+            358,
+            545
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "朱圈",
+              "form": "○",
+              "position": "欄頭古字上方",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p017-c021",
+          "layer": "body",
+          "text": "美久利",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            760,
+            778,
+            815,
+            905
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c022",
+          "layer": "body",
+          "text": "於牟奈州",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            685,
+            775,
+            742,
+            958
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c023",
+          "layer": "body",
+          "text": "邪麻世利",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "邪",
+                "那",
+                "耶"
+              ],
+              "reason": "左旁筆畫草略，牙形和冄形不能完全分辨。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            455,
+            780,
+            515,
+            952
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p18",
+      "label": "館方影像 18",
+      "image_sha256": "946c10ea7f3c9a3391b66a72ad351d615a07c76e0242d135d5e6e8c70c10920e",
+      "state": "reviewed",
+      "note": "全幅是一開兩面。左半面約x245–978，右半面約x982–1725，右緣有書口疊層約x1715–1730。色卡約x1835–1955,y310–1010，不屬原件。右半面依由右至左、先上段後下段讀錄，共4個欄位，其中下段2條：岐波多／邪麻世利、加保與／佐久良乃皮、以上六拾四方波、少彦名命乃遺法。左半面為抄寫識語，共7欄：維旹…、右文化…、不違…、古河醫…、宗圓…、之畢、今成甫助。另有小字細註「己巳」「改瑞庵」「改名」，以及欄頭左側小字「官」。右半面約x1040–1500,y380–960有反面透墨，字形左右相反且墨色淡，判為卷背透寫，不錄為本面文字。左上角約(318–368,148–212)有黑色墨污。另有小墨點約(425–440,1080–1100)、(258–272,678–695)，不是文字。蟲損見於上緣約x868–950、x1005–1100；中縫約x840–870,y785–935與x1090–1110,y795–935；左緣約(272–312,990–1065)；右緣約(1595–1635,150–215)與(1640–1680,995–1100)；左半面約(578–605,628–662)的蟲損貼近「宗圓」欄第5字「六」。全幅沒有朱圈、訓點、墨印或題簽。已確認沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p018-c001",
+          "layer": "body",
+          "text": "岐波多",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1610,
+            365,
+            1662,
+            500
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p018-c002",
+          "layer": "body",
+          "text": "邪麻世利",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "邪",
+                "耶",
+                "那"
+              ],
+              "reason": "右旁作阝。左旁像「牙」，但寫得較草，與「耶」「那」的左旁都相近。字形較近「邪」。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1602,
+            778,
+            1655,
+            962
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p018-c003",
+          "layer": "body",
+          "text": "加保與",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1518,
+            365,
+            1582,
+            502
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p018-c004",
+          "layer": "body",
+          "text": "佐久良乃皮",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1535,
+            782,
+            1588,
+            978
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p018-c005",
+          "layer": "body",
+          "text": "以上六拾四方波",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1375,
+            462,
+            1442,
+            775
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p018-c006",
+          "layer": "body",
+          "text": "少彦名命乃遺法",
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "彦",
+                "彥"
+              ],
+              "reason": "上部寫法屬異體，難以判定作「彦」還是「彥」。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1298,
+            368,
+            1360,
+            692
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p018-c007",
+          "layer": "paratext",
+          "text": "維旹天明三癸卯歳",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            835,
+            405,
+            888,
+            762
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p018-c008",
+          "layer": "paratext",
+          "text": "右文化六",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            762,
+            480,
+            810,
+            638
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p018-c009",
+          "layer": "note",
+          "text": "己巳",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            784,
+            640,
+            808,
+            673
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p018-c010",
+          "layer": "paratext",
+          "text": "秋八月以借本一字一畫",
+          "uncertainties": [
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "畫",
+                "盡"
+              ],
+              "reason": "末字下部筆畫和「盡」相近；按字形中部及前文「一字」，作「畫」。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            758,
+            675,
+            810,
+            1165
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p018-c011",
+          "layer": "paratext",
+          "text": "不違臨冩畢",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "冩",
+                "寫"
+              ],
+              "reason": "字頭作冖形，屬「寫」的異體。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            685,
+            478,
+            740,
+            728
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p018-c012",
+          "layer": "note",
+          "text": "官",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            606,
+            452,
+            634,
+            492
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p018-c013",
+          "layer": "paratext",
+          "text": "古河醫嵩本宗慶",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "嵩",
+                "菖",
+                "蒿"
+              ],
+              "reason": "上部三豎像「山」，也可能是艸頭草寫；下部近「高」。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            618,
+            468,
+            666,
+            772
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p018-c014",
+          "layer": "note",
+          "text": "改瑞庵",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            628,
+            775,
+            666,
+            882
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p018-c015",
+          "layer": "paratext",
+          "text": "杏川元春",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "杏",
+                "吉"
+              ],
+              "reason": "上部是木形的十字加左右點，下部近口。和「吉」上部的士形不合。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            600,
+            880,
+            662,
+            1062
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p018-c016",
+          "layer": "note",
+          "text": "改名",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            630,
+            1088,
+            664,
+            1165
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p018-c017",
+          "layer": "paratext",
+          "text": "宗圓文化六歳秋八月於東都杏川家冩",
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "六"
+              ],
+              "reason": "右側緊貼蟲損痕，筆形受干擾；從殘存的點和兩腳看，仍作「六」。"
+            },
+            {
+              "offset": 12,
+              "length": 1,
+              "candidates": [
+                "杏",
+                "吉"
+              ],
+              "reason": "與第四欄「杏川」同形，上部近木形。"
+            },
+            {
+              "offset": 15,
+              "length": 1,
+              "candidates": [
+                "冩",
+                "寫"
+              ],
+              "reason": "字頭作冖形，屬異體。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            533,
+            465,
+            600,
+            1178
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p018-c018",
+          "layer": "paratext",
+          "text": "之畢",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            463,
+            467,
+            513,
+            548
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p018-c019",
+          "layer": "paratext",
+          "text": "今成甫助",
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "甫",
+                "東",
+                "甬"
+              ],
+              "reason": "第三字是草寫，上部的點和橫筆不清楚，中部是用形。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            463,
+            948,
+            515,
+            1132
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003651/canvas/p19",
+      "label": "館方影像 19",
+      "image_sha256": "cfda8cf470f4b754dd2a69ad281925708c2997cdb43fabdadf4e6ecd7a6a8303",
+      "state": "reviewed-blank",
+      "note": "這一幅是一冊合起來的線裝本外封面，平放在灰色底板上拍攝。書冊約在 x570–1385、y110–1255。訂線在左緣，約 x575–630，從裝訂方向推斷這一面可能是後表紙，但單憑圖像不能確定。封面是素色黃褐紙，沒有欄格，欄數為 0。全幅沒有正文、細註、圖旁題字、柱題、圈點或訓點，也沒有題簽或題簽剝落後的痕跡，沒有墨印或朱印，也看不到透墨字形。\n\n墨點和墨污都不是文字：上緣約 (720–732,145–160) 有一個小黑點；書腦近訂線處約 (603–615,722–737) 和 (596–608,985–1000) 有小黑點；下緣約 (1080–1108,1172–1192) 有一塊黑色墨污；下緣約 (705–715,1180–1197) 有一道細小黑痕。\n\n破損和剝落也不是文字：右上角約 x1250–1365、y115–220 有紙纖維捲起和破損，形狀像「4」，回圖確認是撕起的白色紙纖維，沒有筆畫結構，不是文字；左上約 x820–840、y155–235 有一條豎向小紙片；左中約 x720–760、y310–335 和中右約 x1190–1225、y680–720 各有一處淺色剝落斑；左中下約 x685–780、y800–935 有撕裂並捲起；中央約 x980–1065、y620–700 有細長紙面裂紋；右下約 x1165–1195、y1045–1095 和 x1300–1335、y1140–1195 有小破口。下段約 x565–630、y830–1160 有散開下垂的訂線線頭。\n\n右側約 x1835–1965、y310–1010 是現代拍攝用的色卡，只有色塊，沒有文字或刻度字，不算底本內容，也不列為 unit。\n\n全幅已經逐區看過，沒有未讀的位置。兩軌都判定 units 為空，回圖後與原圖相符。兩軌原始欄都是 0 項，所以不需要分派證據去向，excluded 為空。",
+      "columns": []
+    }
+  ]
+}

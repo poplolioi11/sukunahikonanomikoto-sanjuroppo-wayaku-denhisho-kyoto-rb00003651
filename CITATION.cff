@@ -1,0 +1,27 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "《少名彦名命三十六法和薬伝秘書》轉錄（京都大学附属図書館 富士川文庫藏寫本） / Sukunahikonanomikoto sanjūroppō wayaku denhisho, a transcription of the Fujikawa Collection manuscript at Kyoto University Library",
+  "version": "0.2.0",
+  "message": "Cite this transcription version and its source canvas or column identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "references": [
+    {
+      "type": "catalogue",
+      "title": "少名彦名命三十六法和薬伝秘書（富士川文庫 ス/26）",
+      "authors": [
+        {
+          "name": "京都大学附属図書館"
+        }
+      ],
+      "doi": "10.82748/rb00003651",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003651"
+    }
+  ]
+}
