@@ -25,3 +25,17 @@ This manuscript in the Fujikawa Collection at Kyoto University Library uses Chin
 Find p004-c001 in document.json. The uncertainty at offset 1 concerns 吹 immediately after the circle. Follow the page identifier to canvas 4 to compare the reading with the image.
 
 [京都大学附属図書館所蔵『少名彦名命三十六法和薬伝秘書』](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003651)
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與引用 / Version and citation
+
+引用本次轉錄請使用 [v0.2.0 版本 DOI](https://doi.org/10.5281/zenodo.25724613)。查閱同一作品的歷次版本，請使用[全版本 DOI](https://doi.org/10.5281/zenodo.25724612)。
+
+Cite [v0.2.0](https://doi.org/10.5281/zenodo.25724613) for this transcription. The [series DOI](https://doi.org/10.5281/zenodo.25724612) links all versions.
+
+封包內的校驗清單適用於 [GitHub 固定發行包](https://github.com/poplolioi11/sukunahikonanomikoto-sanjuroppo-wayaku-denhisho-kyoto-rb00003651/releases/tag/v0.2.0)和 Zenodo 的同一份 ZIP。主分支的說明與引用資料會隨封存資訊更新。
+
+The checksums in the release apply to the identical ZIP on GitHub and Zenodo. Documentation and citation metadata on the main branch may be updated after archiving.
+
+<!-- ancient-archive-citation:end -->

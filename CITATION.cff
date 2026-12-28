@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "《少名彦名命三十六法和薬伝秘書》轉錄（京都大学附属図書館 富士川文庫藏寫本） / Sukunahikonanomikoto sanjūroppō wayaku denhisho, a transcription of the Fujikawa Collection manuscript at Kyoto University Library",
+  "title": "《少名彦名命三十六法和薬伝秘書》轉錄(京都大学附属図書館 富士川文庫藏寫本) / Sukunahikonanomikoto sanjūroppō wayaku denhisho, a transcription of the Fujikawa Collection manuscript at Kyoto University Library",
   "version": "0.2.0",
   "message": "Cite this transcription version and its source canvas or column identifier.",
   "authors": [
@@ -22,6 +22,32 @@
       ],
       "doi": "10.82748/rb00003651",
       "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003651"
+    }
+  ],
+  "keywords": [
+    "醫學史",
+    "日本醫學",
+    "江戶時代",
+    "富士川文庫",
+    "日本寫本",
+    "和藥",
+    "漢字記音",
+    "少名彦名命三十六法和薬伝秘書",
+    "History of Medicine",
+    "Japanese medicine",
+    "Edo period",
+    "Fujikawa Collection",
+    "Japanese manuscripts",
+    "Phonetic writing",
+    "Manuscript transmission",
+    "Sukunahikonanomikoto sanjūroppō wayaku denhisho"
+  ],
+  "doi": "10.5281/zenodo.25724613",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.25724612",
+      "description": "Zenodo series DOI for all versions"
     }
   ]
 }
